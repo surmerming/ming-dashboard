@@ -1,0 +1,4 @@
+# 图片处理 ml 依赖（约 1.2–2GB）：去水印（opencv / LaMa）与抠图（rembg / onnxruntime）
+opencv-python-headless>=4.10.0
+rembg[cpu]>=2.0.60
+torch>=2.4.0

@@ -1,0 +1,9 @@
+{
+  "id": "obs-ming-dashboard",
+  "name": "我的工作台",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "个人工作台：日历、待办、本地文件搜索和办公 Agent。",
+  "author": "Ming",
+  "isDesktopOnly": true
+}

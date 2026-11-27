@@ -1,0 +1,30 @@
+{
+  "name": "@local/dsh-ming-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "个人工作台 DeepSeek Harness 插件",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "files": [
+    "lib",
+    "client.js",
+    "web-dist",
+    "cordis.patch.yml",
+    "package.json"
+  ]
+}

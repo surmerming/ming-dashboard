@@ -1,0 +1,11 @@
+node_modules
+dist
+build
+build-output
+.venv
+__pycache__
+.pnpm-store
+pnpm-lock.yaml
+apps/backend/.data
+# 生成产物
+apps/frontend/public

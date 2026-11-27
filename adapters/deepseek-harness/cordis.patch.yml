@@ -1,0 +1,4 @@
+# Register the host half so Harness includes this package in its client graph.
+- insert:
+    - id: ming-dashboard
+      name: '@local/dsh-ming-dashboard'

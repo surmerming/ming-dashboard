@@ -1,0 +1,19 @@
+app:
+  name: ming-dashboard
+  timezone: Asia/Shanghai
+server:
+  host: 127.0.0.1
+  port: 8765
+database:
+  url: ${DATABASE_URL}
+storage:
+  allowed_roots: []
+  excluded_paths: [node_modules, .git, .obsidian]
+  max_file_size_mb: 50
+model:
+  provider: deepseek
+  api_base_url: ${DEEPSEEK_API_BASE_URL}
+  api_key: ${DEEPSEEK_API_KEY}
+  model: ${DEEPSEEK_MODEL}
+agent:
+  require_write_confirmation: true

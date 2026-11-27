@@ -1,0 +1,38 @@
+{
+  "name": "ming-dashboard",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@11.6.0",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter @ming/frontend dev",
+    "dev:backend": "cd apps/backend && ./.venv/bin/uvicorn app.main:app --reload --reload-dir app --port 8765",
+    "build": "pnpm --filter @ming/frontend build && pnpm build:harness && pnpm build:obsidian",
+    "build:harness": "node scripts/build-harness.mjs",
+    "build:obsidian": "node scripts/build-obsidian.mjs",
+    "link:harness": "node scripts/link-harness.mjs",
+    "link:obsidian": "node scripts/link-obsidian.mjs",
+    "unlink:harness": "node scripts/link-harness.mjs --unlink",
+    "unlink:obsidian": "node scripts/link-obsidian.mjs --unlink",
+    "db:up": "docker compose -f infra/docker-compose.yml up -d mysql",
+    "db:down": "docker compose -f infra/docker-compose.yml down",
+    "db:migrate": "cd apps/backend && ./.venv/bin/alembic -c alembic.ini upgrade head",
+    "doctor": "node scripts/doctor.mjs",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc -p apps/frontend/tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.15.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.74.0"
+  }
+}

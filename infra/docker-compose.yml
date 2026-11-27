@@ -1,0 +1,19 @@
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: ming-dashboard-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: ming_dashboard
+      MYSQL_USER: ming
+      MYSQL_PASSWORD: ming
+      MYSQL_ROOT_PASSWORD: change-me-root
+    ports: ['3306:3306']
+    volumes: ['ming_dashboard_mysql:/var/lib/mysql']
+    healthcheck:
+      test: ['CMD', 'mysqladmin', 'ping', '-h', 'localhost', '-u', 'ming', '-pming']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+volumes:
+  ming_dashboard_mysql:

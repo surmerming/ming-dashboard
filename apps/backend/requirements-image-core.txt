@@ -1,0 +1,5 @@
+# 图片处理 core 依赖（约 50MB）：压缩、上传与界面所需
+pillow>=11.0.0
+pillow-heif>=0.20.0
+numpy>=1.26.0,<2.3.0
+python-multipart>=0.0.12
