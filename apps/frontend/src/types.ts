@@ -24,11 +24,12 @@ export type IconName =
   | 'tools'
   | 'shield'
   | 'image'
-  | 'upload';
+  | 'upload'
+  | 'square';
 
 export type Priority = '高' | '中' | '低';
 
-export type PageId = 'home' | 'calendar' | 'todo' | 'search' | 'agent' | 'focus' | 'image';
+export type PageId = 'home' | 'calendar' | 'todo' | 'search' | 'agent' | 'note' | 'focus' | 'image';
 
 export type CalendarCategory = 'work' | 'personal' | 'agent';
 export type ScheduleColor = 'blue' | 'green' | 'yellow' | 'red' | 'purple';
@@ -89,6 +90,7 @@ export type AgentMessage = {
   text: string;
   files: string[];
   taskId?: string;
+  outputFiles?: string[];
   pending?: boolean;
   failed?: boolean;
   cancelled?: boolean;

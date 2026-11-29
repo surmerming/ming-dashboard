@@ -7,6 +7,7 @@ const workspaceNav: { id: string; label: string; icon: IconName; page?: PageId }
   { id: 'todo', label: '待办事项', icon: 'check', page: 'todo' },
   { id: 'search', label: '文件搜索', icon: 'search', page: 'search' },
   { id: 'agent', label: '办公 Agent', icon: 'agent', page: 'agent' },
+  { id: 'note', label: '随手记', icon: 'pen', page: 'note' },
 ];
 
 const toolboxNav: { id: string; label: string; icon: IconName; page: PageId }[] = [

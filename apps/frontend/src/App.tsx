@@ -9,6 +9,7 @@ import { SearchPage } from './components/search/SearchPage';
 import { AgentPage } from './components/agent/AgentPage';
 import { FocusPage } from './components/focus/FocusPage';
 import { ImagePage } from './components/image/ImagePage';
+import { NotePage } from './components/note/NotePage';
 import { SettingsModal } from './components/settings/SettingsModal';
 import { useAgentChat } from './hooks/useAgentChat';
 import { useFocusTimer } from './hooks/useFocusTimer';
@@ -25,6 +26,7 @@ const pageLabels: Record<PageId, string> = {
   todo: '待办事项',
   search: '文件搜索',
   agent: '办公 Agent',
+  note: '随手记',
   focus: '番茄钟',
   image: '图片处理',
 };
@@ -97,6 +99,14 @@ export default function App() {
     navigate('agent');
   }
 
+  function startNewAgentConversation() {
+    if (!agent.startNewConversation()) {
+      showToast('请先停止当前任务，再新建对话');
+      return;
+    }
+    navigate('agent');
+  }
+
   return (
     <div className="app-shell">
       {sidebarOpen && <button className="sidebar-mask" aria-label="关闭导航" onClick={() => setSidebarOpen(false)} />}
@@ -108,6 +118,7 @@ export default function App() {
           section={activePage === 'focus' || activePage === 'image' ? '工具箱' : undefined}
           onOpenNav={() => setSidebarOpen(true)}
           onOpenSettings={() => setSettingsOpen(true)}
+          onNewConversation={startNewAgentConversation}
         />
 
         <main className="content" ref={contentRef}>
@@ -136,9 +147,11 @@ export default function App() {
               model={agent.model}
               sending={agent.sending}
               activeTaskId={agent.activeTaskId}
-              tasks={agent.tasks}
-              historyLoading={agent.historyLoading}
-              historyError={agent.historyError}
+              conversations={agent.conversations}
+              conversationsLoading={agent.conversationsLoading}
+              conversationsError={agent.conversationsError}
+              activeConversationId={agent.activeConversationId}
+              activeConversation={agent.activeConversation}
               onModelChange={agent.setModel}
               onSend={(prompt) => void agent.send(prompt)}
               onRemoveFile={agent.removeFile}
@@ -146,9 +159,11 @@ export default function App() {
               onAttachGroup={agent.attach}
               onNotice={showToast}
               onCancel={() => void agent.cancel()}
-              onRefreshTasks={() => void agent.refreshTasks()}
+              onOpenConversation={agent.openConversation}
+              onRefreshConversations={() => void agent.refreshConversations()}
             />
           )}
+          {activePage === 'note' && <NotePage showToast={showToast} />}
           {activePage === 'calendar' && (
             <CalendarPage
               now={now}

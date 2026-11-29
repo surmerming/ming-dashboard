@@ -1271,6 +1271,339 @@
         color: var(--muted);
       }
 
+      /* 随手记 */
+      .note-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+        align-items: start;
+      }
+      .note-layout.editing {
+        grid-template-columns: minmax(0, 1fr) 340px;
+      }
+      .note-topbar {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--border);
+        margin-bottom: 12px;
+      }
+      .note-topbar .note-status {
+        margin-left: auto;
+      }
+      .note-editor .note-tools {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        flex-wrap: wrap;
+        padding-bottom: 10px;
+        border-bottom: 1px solid var(--border);
+        margin-bottom: 12px;
+      }
+      .note-tools button {
+        height: 30px;
+        min-width: 30px;
+        padding: 0 8px;
+        border: 0;
+        border-radius: 6px;
+        background: transparent;
+        color: var(--text-2);
+        font-size: 13px;
+      }
+      .note-tools button:hover {
+        background: var(--canvas);
+        color: var(--accent);
+      }
+      .note-tools .sep {
+        width: 1px;
+        height: 18px;
+        background: var(--border);
+        margin: 0 4px;
+      }
+      .note-tools .tool-state {
+        margin-left: auto;
+        display: flex;
+        gap: 6px;
+        align-items: center;
+      }
+      .note-input {
+        width: 100%;
+        border: 0;
+        outline: 0;
+        resize: none;
+        font-family: var(--mono);
+        font-size: 13px;
+        line-height: 1.7;
+        color: var(--text);
+        min-height: 420px;
+        padding: 4px 2px;
+      }
+      .note-input::placeholder {
+        color: var(--muted);
+      }
+      .note-preview {
+        min-height: 420px;
+        padding: 4px 2px;
+        font-size: 14px;
+        line-height: 1.7;
+        word-break: break-word;
+      }
+      .note-preview h1,
+      .note-preview h2,
+      .note-preview h3 {
+        margin: 14px 0 8px;
+        line-height: 1.35;
+      }
+      .note-preview h1 {
+        font-size: 22px;
+      }
+      .note-preview h2 {
+        font-size: 18px;
+      }
+      .note-preview h3 {
+        font-size: 15px;
+      }
+      .note-preview p {
+        margin: 8px 0;
+      }
+      .note-preview ul,
+      .note-preview ol {
+        margin: 8px 0;
+        padding-left: 22px;
+      }
+      .note-preview li {
+        margin: 2px 0;
+      }
+      .note-preview blockquote {
+        border-left: 3px solid var(--accent);
+        background: var(--accent-soft);
+        padding: 8px 12px;
+        margin: 10px 0;
+        color: var(--text-2);
+      }
+      .note-preview code {
+        font-family: var(--mono);
+        background: var(--canvas);
+        border-radius: 4px;
+        padding: 1px 5px;
+        font-size: 12px;
+      }
+      .note-preview pre {
+        background: #1f2430;
+        color: #e8eaed;
+        border-radius: 8px;
+        padding: 14px;
+        overflow: auto;
+        margin: 10px 0;
+      }
+      .note-preview pre code {
+        background: transparent;
+        color: inherit;
+        padding: 0;
+      }
+      .note-preview img {
+        max-width: 100%;
+        border-radius: 8px;
+        margin: 8px 0;
+        display: block;
+      }
+      .note-preview a {
+        color: var(--accent);
+      }
+      .note-preview hr {
+        border: 0;
+        border-top: 1px solid var(--border);
+        margin: 14px 0;
+      }
+      .note-footer {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        border-top: 1px solid var(--border);
+        padding-top: 12px;
+        margin-top: 12px;
+      }
+      .note-hint {
+        font-size: 11px;
+        color: var(--muted);
+        flex: 1;
+      }
+      .note-status {
+        font-size: 11px;
+        border-radius: 10px;
+        padding: 2px 9px;
+        white-space: nowrap;
+      }
+      .note-status.todo {
+        background: var(--warning-soft);
+        color: var(--warning-dark);
+      }
+      .note-status.done {
+        background: var(--success-soft);
+        color: var(--success);
+      }
+      .note-list {
+        max-height: 620px;
+        overflow-y: auto;
+      }
+      .note-item {
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 10px 12px;
+        margin-bottom: 8px;
+        cursor: pointer;
+        transition: 0.15s;
+        background: var(--card);
+      }
+      .note-item:hover {
+        border-color: var(--accent);
+      }
+      .note-item.active {
+        border-color: var(--accent);
+        background: var(--accent-soft);
+      }
+      .note-item-top {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .note-item-title {
+        font-size: 13px;
+        font-weight: 500;
+        flex: 1;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .note-item-meta {
+        font-size: 11px;
+        color: var(--muted);
+        margin-top: 5px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .note-item-actions {
+        display: flex;
+        gap: 2px;
+      }
+      .note-tabs {
+        display: flex;
+        gap: 4px;
+      }
+      .note-tab {
+        border: 0;
+        background: transparent;
+        border-radius: 6px;
+        padding: 5px 12px;
+        font-size: 12px;
+        color: var(--text-2);
+      }
+      .note-tab:hover {
+        background: var(--canvas);
+      }
+      .note-tab.on {
+        background: var(--accent-soft);
+        color: var(--accent);
+        font-weight: 500;
+      }
+
+      /* 历史记录筛选 */
+      .note-history-title {
+        gap: 12px;
+      }
+      .note-history-head {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+      .note-filter {
+        display: inline-flex;
+        gap: 2px;
+        background: var(--canvas);
+        border-radius: 8px;
+        padding: 3px;
+      }
+      .note-filter button {
+        border: 0;
+        background: transparent;
+        border-radius: 6px;
+        padding: 4px 10px;
+        font-size: 12px;
+        color: var(--text-2);
+      }
+      .note-filter button:hover {
+        color: var(--accent);
+      }
+      .note-filter button.on {
+        background: #fff;
+        color: var(--accent);
+        font-weight: 500;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+      }
+
+      /* 本地存储容量提示 */
+      .note-storage {
+        margin-top: 12px;
+        padding-top: 12px;
+        border-top: 1px solid var(--border);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 11px;
+        color: var(--muted);
+      }
+      .note-storage .bar {
+        flex: 1;
+        height: 4px;
+        background: var(--canvas);
+        border-radius: 3px;
+        overflow: hidden;
+      }
+      .note-storage .bar i {
+        display: block;
+        height: 100%;
+        background: var(--accent);
+        border-radius: 3px;
+        transition: width 0.3s;
+      }
+      .note-storage .bar i.warn {
+        background: var(--warning);
+      }
+      .note-storage .bar i.err {
+        background: var(--error);
+      }
+
+      /* 预览：任务列表复选框 */
+      .note-preview li.task {
+        list-style: none;
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+      }
+      .note-preview li.task input[type='checkbox'] {
+        margin-top: 5px;
+        accent-color: var(--accent);
+        flex: none;
+        cursor: default;
+      }
+      .note-preview li.task span {
+        flex: 1;
+      }
+      .note-preview .empty {
+        color: var(--muted);
+        font-size: 13px;
+        padding: 32px 0;
+        text-align: center;
+      }
+      @media (max-width: 1180px) {
+        .note-layout {
+          grid-template-columns: 1fr;
+        }
+      }
+
       /* modal */
       .mask {
         position: fixed;
@@ -1550,6 +1883,9 @@
         <rect x="3" y="3" width="18" height="18" rx="4" />
         <path d="m8 12 3 3 5-6" />
       </symbol>
+      <symbol id="i-square" viewBox="0 0 24 24">
+        <rect x="3.75" y="3.75" width="16.5" height="16.5" rx="3.5" />
+      </symbol>
       <symbol id="i-search" viewBox="0 0 24 24">
         <circle cx="10.5" cy="10.5" r="6.5" />
         <path d="m15.5 15.5 4.5 4.5" />
@@ -1606,6 +1942,9 @@
         <circle cx="6" cy="18" r="2.5" />
         <path d="M8 8l12 10M8 16 20 6" />
       </symbol>
+      <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5z" /><path d="M15 3v5h4M8 12h8M8 16h6" /></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z" /><circle cx="12" cy="12" r="2.5" /></symbol>
+      <symbol id="i-save" viewBox="0 0 24 24"><path d="M5 3h12l4 4v14H5z" /><path d="M9 3v6h7V3M8 21v-7h8v7" /></symbol>
       <symbol id="i-history" viewBox="0 0 24 24">
         <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
         <path d="M3 3v5h5M12 7v5l3 2" />
@@ -1639,6 +1978,9 @@
           </button>
           <button class="nav-item" data-nav="agent" onclick="go('agent')">
             <svg class="ico"><use href="#i-agent" /></svg><span class="label">办公 Agent</span>
+          </button>
+          <button class="nav-item" data-nav="note" onclick="go('note')">
+            <svg class="ico"><use href="#i-note" /></svg><span class="label">随手记</span>
           </button>
         </div>
         <div class="nav-group">
@@ -1847,6 +2189,68 @@
               <button class="todo-add" onclick="addTodo()">
                 <svg class="ico sm"><use href="#i-plus" /></svg> 新建一条待办
               </button>
+            </div>
+          </section>
+
+          <!-- 随手记 -->
+          <section class="page full" id="page-note">
+            <div class="page-head">
+              <div>
+                <h1>随手记</h1>
+                <p>一个轻量 Markdown 编辑器，文本与图片可直接粘贴，随时保存、回看历史。</p>
+              </div>
+            </div>
+            <div class="note-layout" id="noteLayout">
+              <div class="card card-pad note-editor" id="noteEditor" style="display: none">
+                <div class="note-topbar">
+                  <button class="btn ghost sm" onclick="noteNew()"><svg class="ico sm"><use href="#i-plus" /></svg>新建</button>
+                  <button class="btn ghost sm" onclick="noteMark()" id="noteMarkBtn">标记已完成</button>
+                  <span class="note-status todo" id="noteStatusBadge">未处理</span>
+                </div>
+                <div class="note-tools">
+                  <button title="加粗" onclick="noteWrap('**','**')"><b>B</b></button>
+                  <button title="斜体" onclick="noteWrap('*','*')"><i>I</i></button>
+                  <button title="行内代码" onclick="noteWrap('`','`')">&lt;/&gt;</button>
+                  <button title="链接" onclick="noteWrap('[','](https://)')">🔗</button>
+                  <span class="sep"></span>
+                  <button title="标题" onclick="noteLine('# ')">H1</button>
+                  <button title="列表" onclick="noteLine('- ')">≡</button>
+                  <button title="引用" onclick="noteLine('&gt; ')">❝</button>
+                  <span class="sep"></span>
+                  <button title="粘贴图片（Ctrl+V）" onclick="toast('在编辑区按 Ctrl+V 粘贴剪贴板图片')">
+                    <svg class="ico sm"><use href="#i-image" /></svg>
+                  </button>
+                  <button title="插入分割线" onclick="noteLine('---')">―</button>
+                  <div class="tool-state">
+                    <div class="note-tabs">
+                      <button class="note-tab on" data-mode="edit" onclick="setNoteMode('edit')">编辑</button>
+                      <button class="note-tab" data-mode="preview" onclick="setNoteMode('preview')">预览</button>
+                    </div>
+                  </div>
+                </div>
+                <textarea class="note-input" id="noteInput" placeholder="# 记录点什么…&#10;&#10;支持 Markdown，可直接 Ctrl+V 粘贴图片。"></textarea>
+                <div class="note-preview" id="notePreview" style="display: none"></div>
+                <div class="note-footer">
+                  <span class="note-hint" id="noteHint">新建随手记 · 无时间限制</span>
+                  <button class="btn ghost sm" onclick="noteCancel()">取消</button>
+                  <button class="btn primary sm" onclick="noteSave()"><svg class="ico sm"><use href="#i-save" /></svg>保存</button>
+                </div>
+              </div>
+              <div class="card card-pad" id="noteHistoryCard">
+                <div class="card-title note-history-title">
+                  <div class="note-history-head">
+                    <span>历史记录 <span id="noteCount" style="font-size: 11px; color: var(--muted); font-weight: 400">0 条</span></span>
+                    <div class="note-filter" id="noteFilter">
+                      <button class="on" data-f="all" onclick="setNoteFilter('all')">全部</button>
+                      <button data-f="todo" onclick="setNoteFilter('todo')">未处理</button>
+                      <button data-f="done" onclick="setNoteFilter('done')">已完成</button>
+                    </div>
+                  </div>
+                  <button class="btn primary sm" onclick="noteNew()"><svg class="ico sm"><use href="#i-plus" /></svg>新建随手记</button>
+                </div>
+                <div class="note-list" id="noteList"></div>
+                <div class="note-storage" id="noteStorage"></div>
+              </div>
             </div>
           </section>
 
@@ -2111,6 +2515,7 @@
         todo: { cur: '待办事项' },
         search: { cur: '文件搜索' },
         agent: { cur: '办公 Agent' },
+        note: { cur: '随手记' },
         focus: { parent: '工具箱', cur: '番茄钟' },
         image: { parent: '工具箱', cur: '图片处理' },
       };
@@ -2126,6 +2531,9 @@
         sep.style.display = c.parent ? '' : 'none';
         document.getElementById('crumbCur').textContent = c.cur;
         document.querySelector('.content').scrollTop = 0;
+      }
+      function escHtml(s) {
+        return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
       }
       let toastTimer;
       function toast(msg) {
@@ -2743,11 +3151,280 @@
         }
       });
 
+      /* 随手记 */
+      const NOTE_KEY = 'ming_notes';
+      const NOTE_SEED_FLAG = 'ming_notes_seeded';
+      let noteId = null, noteStatus = 'todo', noteMode = 'edit', noteFilter = 'all';
+      function noteSeed() {
+        return [
+          { id: 1, status: 'todo', created: '2026-11-29 14:32', updated: '2026-11-29 14:32', content: '# 随手记功能收尾清单\n\n- [x] Markdown 工具栏与编辑/预览切换\n- [x] 剪贴板图片粘贴（Ctrl+V）\n- [ ] 本地存储容量提示优化\n- [ ] 历史记录按状态筛选\n\n> 没有时间限制，想到什么记什么。' },
+          { id: 2, status: 'done', created: '2026-11-29 11:08', updated: '2026-11-29 11:20', content: '## 上午的灵感\n\n图片处理工具已经改成和工作台一致的蓝色主题，视觉上统一多了。\n\n`Ctrl+V` 粘贴图片这个交互很顺手，后面可以考虑支持直接拖入文件。' },
+          { id: 3, status: 'todo', created: '2026-11-28 17:45', updated: '2026-11-28 17:45', content: '读书笔记：长期主义\n\n**复利**不只是资金，也包括认知和人脉。每天看起来很小的进步，拉长到十年就是巨大的差距。\n\n1. 持续做有积累的事\n2. 减少低价值的重复劳动\n3. 定期回顾方向是否正确' },
+          { id: 4, status: 'done', created: '2026-11-28 09:15', updated: '2026-11-28 09:31', content: '## 周会要点\n\n- 首页只保留一个番茄钟入口\n- 日历统一改名为「日程」\n- 压缩 / 去水印 / 抠图 归入工具箱「图片处理」\n\n---\n\n待确认：随手记是否需要同步到云端。' },
+          { id: 5, status: 'todo', created: '2026-11-27 20:03', updated: '2026-11-27 20:03', content: '一个想法：把「办公 Agent」和历史随手记打通，让 AI 能从过去的记录里找上下文。\n\n```js\nconst notes = localStorage.getItem("ming_notes");\n// 作为上下文传给 DeepSeek\n```' }
+        ];
+      }
+      function noteLoadAll() {
+        try {
+          const raw = localStorage.getItem(NOTE_KEY);
+          if (raw === null && !localStorage.getItem(NOTE_SEED_FLAG)) {
+            const seed = noteSeed();
+            localStorage.setItem(NOTE_KEY, JSON.stringify(seed));
+            localStorage.setItem(NOTE_SEED_FLAG, '1');
+            return seed;
+          }
+          return JSON.parse(raw || '[]');
+        } catch (e) {
+          return [];
+        }
+      }
+      function notePersist(list) {
+        try {
+          localStorage.setItem(NOTE_KEY, JSON.stringify(list));
+          return true;
+        } catch (e) {
+          toast('保存失败：本地存储空间不足（图片过多时可能出现）');
+          return false;
+        }
+      }
+      function noteTime() {
+        const d = new Date();
+        return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+      }
+      function noteTitle(md) {
+        const line = (md || '').split('\n').find((l) => l.trim()) || '';
+        return line.replace(/^[#>\s*-]+/, '').replace(/[*`_]/g, '').slice(0, 40) || '未命名随手记';
+      }
+      function noteMd(src) {
+        let s = escHtml(src || '');
+        const codes = [];
+        s = s.replace(/```([\s\S]*?)```/g, (m, c) => {
+          codes.push('<pre><code>' + c.replace(/^\n/, '') + '</code></pre>');
+          return '\u0000CODE' + (codes.length - 1) + '\u0000';
+        });
+        s = s.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, '<img alt="$1" src="$2">');
+        s = s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+        s = s.replace(/^### (.+)$/gm, '<h3>$1</h3>')
+          .replace(/^## (.+)$/gm, '<h2>$1</h2>')
+          .replace(/^# (.+)$/gm, '<h1>$1</h1>');
+        s = s.replace(/^&gt; (.+)$/gm, '<blockquote>$1</blockquote>');
+        s = s.replace(/^---$/gm, '<hr>');
+        s = s.replace(/^\s*[-*] \[([ xX])\] (.+)$/gm, (m, flag, text) => {
+          const done = flag.toLowerCase() === 'x';
+          return '<li class="task' + (done ? ' done' : '') + '"><input type="checkbox" disabled' + (done ? ' checked' : '') + '><span>' + text + '</span></li>';
+        });
+        s = s.replace(/^\s*[-*] (.+)$/gm, '<li>$1</li>');
+        s = s.replace(/((?:<li[\s\S]*?<\/li>\n?)+)/g, '<ul>$1</ul>');
+        s = s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>');
+        s = s.replace(/`([^`]+)`/g, '<code>$1</code>');
+        s = s.split('\n').map((l) => (/^<(h\d|blockquote|ul|li|pre|hr|img)/.test(l.trim()) ? l : l)).join('\n');
+        s = s.replace(/\n{2,}/g, '</p><p>');
+        s = '<p>' + s + '</p>';
+        s = s.replace(/<p>\s*<\/p>/g, '');
+        s = s.replace(/\u0000CODE(\d+)\u0000/g, (m, i) => codes[+i]);
+        return s;
+      }
+      function noteRenderPreview() {
+        const src = document.getElementById('noteInput').value;
+        const pv = document.getElementById('notePreview');
+        if (!src.trim()) {
+          pv.innerHTML = '<div class="empty">暂无内容，切换到「编辑」开始记录，或直接 Ctrl+V 粘贴图片。</div>';
+          return;
+        }
+        pv.innerHTML = noteMd(src);
+      }
+      function setNoteMode(mode) {
+        noteMode = mode;
+        document.querySelectorAll('.note-tab').forEach((b) => b.classList.toggle('on', b.dataset.mode === mode));
+        document.getElementById('noteInput').style.display = mode === 'edit' ? 'block' : 'none';
+        const pv = document.getElementById('notePreview');
+        pv.style.display = mode === 'preview' ? 'block' : 'none';
+        if (mode === 'preview') noteRenderPreview();
+      }
+      function noteWrap(a, b) {
+        setNoteMode('edit');
+        const el = document.getElementById('noteInput');
+        const s = el.selectionStart, e = el.selectionEnd;
+        const sel = el.value.slice(s, e) || '文本';
+        el.value = el.value.slice(0, s) + a + sel + b + el.value.slice(e);
+        el.focus();
+        el.setSelectionRange(s + a.length, s + a.length + sel.length);
+      }
+      function noteLine(prefix) {
+        setNoteMode('edit');
+        const el = document.getElementById('noteInput');
+        const s = el.selectionStart;
+        const lineStart = el.value.lastIndexOf('\n', s - 1) + 1;
+        el.value = el.value.slice(0, lineStart) + prefix + el.value.slice(lineStart);
+        el.focus();
+        el.setSelectionRange(s + prefix.length, s + prefix.length);
+      }
+      function noteSetEditor(open) {
+        document.getElementById('noteEditor').style.display = open ? 'block' : 'none';
+        document.getElementById('noteLayout').classList.toggle('editing', open);
+      }
+      function noteSave() {
+        const content = document.getElementById('noteInput').value;
+        if (!content.trim()) {
+          toast('内容为空，未保存');
+          return;
+        }
+        const list = noteLoadAll();
+        const now = noteTime();
+        if (noteId) {
+          const item = list.find((n) => n.id === noteId);
+          if (item) {
+            item.content = content;
+            item.status = noteStatus;
+            item.updated = now;
+          }
+        } else {
+          noteId = Date.now();
+          list.unshift({ id: noteId, content: content, status: noteStatus, created: now, updated: now });
+        }
+        if (!notePersist(list)) return;
+        renderNotes();
+        document.getElementById('noteHint').textContent = '已保存 · ' + now + ' · 无时间限制';
+        toast('已保存到历史记录');
+      }
+      function noteNew() {
+        noteId = null;
+        noteStatus = 'todo';
+        document.getElementById('noteInput').value = '';
+        document.getElementById('noteHint').textContent = '新建随手记 · 无时间限制';
+        noteSetEditor(true);
+        setNoteMode('edit');
+        notePaintStatus();
+        renderNotes();
+        document.getElementById('noteInput').focus();
+      }
+      function noteCancel() {
+        noteId = null;
+        document.getElementById('noteInput').value = '';
+        noteSetEditor(false);
+        renderNotes();
+      }
+      function notePaintStatus() {
+        const b = document.getElementById('noteStatusBadge');
+        b.textContent = noteStatus === 'done' ? '已完成' : '未处理';
+        b.className = 'note-status ' + (noteStatus === 'done' ? 'done' : 'todo');
+        document.getElementById('noteMarkBtn').textContent = noteStatus === 'done' ? '标记为未处理' : '标记已完成';
+      }
+      function noteMark() {
+        noteStatus = noteStatus === 'done' ? 'todo' : 'done';
+        notePaintStatus();
+        if (noteId) {
+          const list = noteLoadAll();
+          const item = list.find((n) => n.id === noteId);
+          if (item) { item.status = noteStatus; item.updated = noteTime(); notePersist(list); renderNotes(); }
+        }
+        toast(noteStatus === 'done' ? '已标记为完成' : '已标记为未处理');
+      }
+      function noteOpen(id) {
+        const item = noteLoadAll().find((n) => n.id === id);
+        if (!item) return;
+        noteId = item.id;
+        noteStatus = item.status || 'todo';
+        document.getElementById('noteInput').value = item.content;
+        document.getElementById('noteHint').textContent = '保存于 ' + item.updated + ' · 创建于 ' + item.created;
+        noteSetEditor(true);
+        setNoteMode('preview');
+        notePaintStatus();
+        renderNotes();
+      }
+      function noteDel(id) {
+        const list = noteLoadAll().filter((n) => n.id !== id);
+        notePersist(list);
+        if (noteId === id) noteCancel();
+        else renderNotes();
+        toast('已删除该随手记');
+      }
+      function noteToggleStatus(id) {
+        const list = noteLoadAll();
+        const item = list.find((n) => n.id === id);
+        if (!item) return;
+        item.status = item.status === 'done' ? 'todo' : 'done';
+        notePersist(list);
+        if (noteId === id) { noteStatus = item.status; notePaintStatus(); }
+        renderNotes();
+      }
+      function setNoteFilter(f) {
+        noteFilter = f;
+        document.querySelectorAll('#noteFilter button').forEach((b) => b.classList.toggle('on', b.dataset.f === f));
+        renderNotes();
+      }
+      function noteStorageInfo() {
+        let bytes = 0;
+        try {
+          for (let i = 0; i < localStorage.length; i++) {
+            const k = localStorage.key(i);
+            bytes += (k.length + (localStorage.getItem(k) || '').length) * 2;
+          }
+        } catch (e) {}
+        const kb = bytes / 1024;
+        const limit = 5 * 1024; // 浏览器 localStorage 通常约 5MB
+        const pct = Math.min(100, Math.round((kb / limit) * 100));
+        return { kb, limit, pct };
+      }
+      function renderNotes() {
+        const list = noteLoadAll();
+        const filtered = noteFilter === 'all' ? list : list.filter((n) => (n.status || 'todo') === noteFilter);
+        document.getElementById('noteCount').textContent =
+          (noteFilter === 'all' ? list.length : filtered.length + '/' + list.length) + ' 条';
+        const el = document.getElementById('noteList');
+        if (!filtered.length) {
+          const label = noteFilter === 'done' ? '已完成' : noteFilter === 'todo' ? '未处理' : '';
+          el.innerHTML = '<div style="font-size:12px;color:var(--muted);text-align:center;padding:32px 0">' +
+            (label ? '没有「' + label + '」的随手记' : '还没有随手记，保存后会出现在这里') + '</div>';
+        } else {
+          el.innerHTML = filtered.map((n) => {
+            const done = n.status === 'done';
+            const summary = n.content.replace(/!\[[^\]]*\]\([^)]*\)/g, '[图片]').replace(/[#*`>\-\[\]()!]/g, '').replace(/\s+/g, ' ').trim().slice(0, 100);
+            return '<div class="note-item' + (n.id === noteId ? ' active' : '') + '" onclick="noteOpen(' + n.id + ')">' +
+              '<div class="note-item-top"><div class="note-item-title">' + escHtml(n.updated) + '</div>' +
+              '<div class="note-item-actions">' +
+              '<button class="icon-btn" title="' + (done ? '标记为未处理' : '标记已完成') + '" onclick="event.stopPropagation();noteToggleStatus(' + n.id + ')"><svg class="ico sm"><use href="#' + (done ? 'i-check' : 'i-square') + '" /></svg></button>' +
+              '<button class="icon-btn" title="删除" onclick="event.stopPropagation();noteDel(' + n.id + ')"><svg class="ico sm"><use href="#i-trash" /></svg></button>' +
+              '</div></div>' +
+              '<div class="note-item-meta">' + escHtml(summary || '（图片内容）') + '</div>' +
+              '<div class="note-item-meta"><span class="note-status ' + (done ? 'done' : 'todo') + '">' + (done ? '已完成' : '未处理') + '</span></div></div>';
+          }).join('');
+        }
+        const st = noteStorageInfo();
+        const stEl = document.getElementById('noteStorage');
+        if (stEl) {
+          const cls = st.pct >= 90 ? 'err' : st.pct >= 70 ? 'warn' : '';
+          stEl.innerHTML = '<span>本地存储</span><span class="bar"><i class="' + cls + '" style="width:' + st.pct + '%"></i></span><span>' +
+            st.kb.toFixed(1) + ' KB / 约 5 MB</span>';
+        }
+      }
+      document.getElementById('noteInput').addEventListener('paste', (e) => {
+        const items = (e.clipboardData || window.clipboardData).items;
+        for (const it of items) {
+          if (it.type.indexOf('image') === 0) {
+            e.preventDefault();
+            const file = it.getAsFile();
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+              const el = document.getElementById('noteInput');
+              const tag = '![粘贴图片](' + ev.target.result + ')';
+              const s = el.selectionStart, en = el.selectionEnd;
+              el.value = el.value.slice(0, s) + tag + el.value.slice(en);
+              el.focus();
+              el.setSelectionRange(s + tag.length, s + tag.length);
+            };
+            reader.readAsDataURL(file);
+            return;
+          }
+        }
+      });
+
       /* init */
       renderTodos();
       renderEvents();
       renderCalendar();
       renderResults();
+      renderNotes();
       focusPaint();
       const initCfg = getCfg();
       if (initCfg.model) document.getElementById('modelLabel').textContent = initCfg.model;

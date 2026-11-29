@@ -74,6 +74,7 @@ const iconPaths: Record<IconName, ReactNode> = {
     </>
   ),
   upload: <path d="M12 16V4M7 9l5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" />,
+  square: <rect x="3.75" y="3.75" width="16.5" height="16.5" rx="3.5" />,
 };
 
 export function Icon({ name, small = false }: { name: IconName; small?: boolean }) {

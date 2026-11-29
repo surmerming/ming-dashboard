@@ -5,9 +5,10 @@ type Props = {
   section?: string;
   onOpenNav: () => void;
   onOpenSettings: () => void;
+  onNewConversation: () => void;
 };
 
-export function Topbar({ pageLabel, section, onOpenNav, onOpenSettings }: Props) {
+export function Topbar({ pageLabel, section, onOpenNav, onOpenSettings, onNewConversation }: Props) {
   return (
     <header className="topbar">
       <div className="breadcrumb">
@@ -24,9 +25,14 @@ export function Topbar({ pageLabel, section, onOpenNav, onOpenSettings }: Props)
         )}
         <strong>{pageLabel}</strong>
       </div>
-      <button className="topbar-icon" aria-label="设置" title="设置" onClick={onOpenSettings}>
-        <Icon name="settings" />
-      </button>
+      <div className="topbar-actions">
+        <button className="topbar-icon" aria-label="新对话" title="新对话" onClick={onNewConversation}>
+          <Icon name="plus" />
+        </button>
+        <button className="topbar-icon" aria-label="设置" title="设置" onClick={onOpenSettings}>
+          <Icon name="settings" />
+        </button>
+      </div>
     </header>
   );
 }

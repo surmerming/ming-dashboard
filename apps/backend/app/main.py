@@ -6,11 +6,14 @@ import asyncio
 import json
 import os
 import platform
+import re
 import subprocess
 import sys
+import time
 import httpx
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import StreamingResponse
 from typing import Literal
 from pydantic import BaseModel, AliasChoices, Field
 from sqlalchemy import create_engine, text
@@ -18,6 +21,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 from app.image.router import router as image_router
 from app.image.storage import start_cleanup_loop
+from app.notes.router import router as notes_router
 
 
 class Settings(BaseSettings):
@@ -26,6 +30,7 @@ class Settings(BaseSettings):
     deepseek_api_key: str = Field("", validation_alias=AliasChoices("DEEPSEEK_API_KEY", "MING_DEEPSEEK_API_KEY"))
     deepseek_api_base_url: str = Field("https://api.deepseek.com", validation_alias=AliasChoices("DEEPSEEK_API_BASE_URL", "MING_DEEPSEEK_API_BASE_URL"))
     deepseek_model: str = Field("deepseek-chat", validation_alias=AliasChoices("DEEPSEEK_MODEL", "MING_DEEPSEEK_MODEL"))
+    agent_output_dir: str = Field("~/Documents/ming-agent", validation_alias=AliasChoices("AGENT_OUTPUT_DIR", "MING_AGENT_OUTPUT_DIR"))
     model_config = SettingsConfigDict(env_file=("../../.env", ".env"), env_prefix="MING_", extra="ignore")
 settings = Settings()
 
@@ -50,6 +55,7 @@ app.add_middleware(
     allow_private_network=True,
 )
 app.include_router(image_router)
+app.include_router(notes_router)
 engine = create_engine(settings.database_url, pool_pre_ping=True)
 @app.get("/api/health")
 def health() -> dict[str, str]: return {"status":"ok","service":settings.app_name}
@@ -137,6 +143,8 @@ class AgentTaskInput(BaseModel):
     file_paths: list[str] = []
     model: str | None = None
     history: list[AgentContextMessage] = []
+    conversation_id: str | None = None
+    output_dir: str | None = None
 
 class AgentWriteInput(BaseModel):
     path: str
@@ -436,8 +444,11 @@ def file_content(file_id: str) -> dict:
     except OSError: raise HTTPException(500, "Failed to read file")
     return {"id": row["id"], "name": row["file_name"], "path": str(path), "extension": extension.lstrip("."), "content": content}
 
-AGENT_TASK_SELECT = "SELECT id,prompt,status,model,output,error_message,input_files_json,output_files_json,created_at,updated_at FROM agent_tasks"
+AGENT_TASK_SELECT = "SELECT id,prompt,status,model,output,error_message,input_files_json,output_files_json,conversation_id,created_at,updated_at FROM agent_tasks"
+AGENT_CONVERSATION_SELECT = "SELECT id,title,model,created_at,updated_at FROM agent_conversations"
 running_agent_tasks: dict[str, asyncio.Task] = {}
+task_subscribers: dict[str, set[asyncio.Queue]] = {}
+task_output_buffers: dict[str, str] = {}
 
 def parse_file_list(value: str | None) -> list[str]:
     if not value: return []
@@ -452,27 +463,88 @@ def agent_task_dict(row) -> dict:
     task["output_files"] = parse_file_list(task.pop("output_files_json", None))
     return task
 
-async def execute_agent_task(task_id: str, messages: list[dict], model: str, api_key: str):
+def subscribe_task_events(task_id: str) -> asyncio.Queue:
+    queue: asyncio.Queue = asyncio.Queue(maxsize=2000)
+    task_subscribers.setdefault(task_id, set()).add(queue)
+    return queue
+
+def unsubscribe_task_events(task_id: str, queue: asyncio.Queue) -> None:
+    subscribers = task_subscribers.get(task_id)
+    if not subscribers: return
+    subscribers.discard(queue)
+    if not subscribers: task_subscribers.pop(task_id, None)
+
+def publish_task_event(task_id: str, event: dict) -> None:
+    for queue in list(task_subscribers.get(task_id, ())):
+        try: queue.put_nowait(event)
+        except asyncio.QueueFull: pass
+
+def resolve_agent_output_dir(requested: str | None) -> Path:
+    if requested:
+        candidate = Path(requested).expanduser().resolve()
+        if candidate.is_dir(): return candidate
+    default = Path(settings.agent_output_dir).expanduser()
+    default.mkdir(parents=True, exist_ok=True)
+    return default
+
+def save_agent_output(output_dir: Path, content: str, task_id: str) -> str:
+    body = content.strip()
+    extension = ".html" if re.match(r"(?is)^<(?:!doctype\s+html|html)", body) else ".md"
+    first_line = next((line.strip() for line in body.splitlines() if line.strip()), "")
+    title = re.sub(r"[\\/:*?\"<>|#`*\s]+", "-", first_line)[:40].strip("-")
+    stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
+    target_dir = output_dir.expanduser().resolve()
+    target_dir.mkdir(parents=True, exist_ok=True)
+    path = target_dir / f"{title or 'agent-result'}-{stamp}{extension}"
+    if path.exists(): path = target_dir / f"{title or 'agent-result'}-{stamp}-{task_id[:6]}{extension}"
+    path.write_text(body + "\n", encoding="utf-8")
+    return str(path)
+
+async def execute_agent_task(task_id: str, messages: list[dict], model: str, api_key: str, output_dir: Path):
+    output = ""; status = "succeeded"; error = ""; output_files: list[str] = []
     try:
         with engine.begin() as connection:
             started = connection.execute(text("UPDATE agent_tasks SET status='running',updated_at=:now WHERE id=:id AND status='queued'"), {"id": task_id, "now": datetime.utcnow()})
         if started.rowcount == 0: return
         try:
             if not api_key: raise RuntimeError("DEEPSEEK_API_KEY is not configured")
-            async with httpx.AsyncClient(timeout=120) as client:
-                response = await client.post(settings.deepseek_api_base_url.rstrip("/") + "/chat/completions", headers={"Authorization": f"Bearer {api_key}"}, json={"model": model, "messages": messages})
-                response.raise_for_status()
-            status, output, error = "succeeded", response.json()["choices"][0]["message"]["content"], ""
+            last_flush = time.monotonic()
+            async with httpx.AsyncClient(timeout=300) as client:
+                async with client.stream("POST", settings.deepseek_api_base_url.rstrip("/") + "/chat/completions", headers={"Authorization": f"Bearer {api_key}"}, json={"model": model, "messages": messages, "stream": True}) as response:
+                    response.raise_for_status()
+                    async for line in response.aiter_lines():
+                        if not line.startswith("data:"): continue
+                        data = line[5:].strip()
+                        if data == "[DONE]": break
+                        try: chunk = json.loads(data)
+                        except ValueError: continue
+                        choices = chunk.get("choices") or []
+                        delta = (choices[0].get("delta") or {}).get("content") if choices else ""
+                        if not delta: continue
+                        offset = len(output); output += delta
+                        task_output_buffers[task_id] = output
+                        publish_task_event(task_id, {"type": "delta", "text": delta, "offset": offset})
+                        if time.monotonic() - last_flush > 0.6:
+                            last_flush = time.monotonic()
+                            with engine.begin() as connection:
+                                connection.execute(text("UPDATE agent_tasks SET output=:output,updated_at=:now WHERE id=:id"), {"output": output, "id": task_id, "now": datetime.utcnow()})
         except asyncio.CancelledError:
             with engine.begin() as connection:
-                connection.execute(text("UPDATE agent_tasks SET status='cancelled',updated_at=:now WHERE id=:id AND status IN ('queued','running')"), {"id": task_id, "now": datetime.utcnow()})
+                connection.execute(text("UPDATE agent_tasks SET status='cancelled',output=:output,updated_at=:now WHERE id=:id AND status IN ('queued','running')"), {"output": output, "id": task_id, "now": datetime.utcnow()})
+            publish_task_event(task_id, {"type": "done", "task": {"id": task_id, "status": "cancelled", "output": output, "error_message": "", "output_files": []}})
             return
         except Exception as exc:
-            status, output, error = "failed", "", str(exc)[:500]
+            status, error = "failed", str(exc)[:500]
+        if status == "succeeded" and output.strip():
+            try: output_files = [save_agent_output(output_dir, output, task_id)]
+            except OSError: output_files = []
         with engine.begin() as connection:
-            connection.execute(text("UPDATE agent_tasks SET status=:status,output=:output,error_message=:error,updated_at=:now WHERE id=:id AND status='running'"), {"id": task_id, "status": status, "output": output, "error": error, "now": datetime.utcnow()})
+            connection.execute(text("UPDATE agent_tasks SET status=:status,output=:output,error_message=:error,output_files_json=:files,updated_at=:now WHERE id=:id AND status='running'"), {"id": task_id, "status": status, "output": output, "error": error, "files": json.dumps(output_files), "now": datetime.utcnow()})
+            connection.execute(text("UPDATE agent_conversations c JOIN agent_tasks t ON t.conversation_id=c.id SET c.updated_at=:now WHERE t.id=:id"), {"id": task_id, "now": datetime.utcnow()})
+        publish_task_event(task_id, {"type": "done", "task": {"id": task_id, "status": status, "output": output, "error_message": error, "output_files": output_files}})
     finally:
         running_agent_tasks.pop(task_id, None)
+        task_output_buffers.pop(task_id, None)
 
 def collect_directory_context(root: Path) -> str:
     blocks: list[str] = []; total = 0; scanned = 0
@@ -503,10 +575,20 @@ async def create_agent_task(payload: AgentTaskInput) -> dict:
             except OSError: pass
     messages = [{"role": item.role, "content": item.content[-20000:]} for item in payload.history[-12:]]
     messages.append({"role": "user", "content": task_text})
+    conversation_id = payload.conversation_id
     with engine.begin() as connection:
-        connection.execute(text("INSERT INTO agent_tasks (id,prompt,status,model,input_files_json,output_files_json,created_at,updated_at) VALUES (:id,:prompt,'queued',:model,:input_files,'[]',:now,:now)"), {"id": task_id, "prompt": payload.prompt, "model": model, "input_files": json.dumps(payload.file_paths), "now": now})
-    running_agent_tasks[task_id] = asyncio.create_task(execute_agent_task(task_id, messages, model, api_key))
-    return {"id": task_id, "status": "queued", "output": "", "error": ""}
+        if conversation_id and not connection.execute(text("SELECT id FROM agent_conversations WHERE id=:id"), {"id": conversation_id}).scalar_one_or_none():
+            conversation_id = None
+        if conversation_id:
+            connection.execute(text("UPDATE agent_conversations SET model=:model,updated_at=:now WHERE id=:id"), {"id": conversation_id, "model": model, "now": now})
+        else:
+            conversation_id = str(uuid4())
+            title = re.sub(r"\s+", " ", payload.prompt).strip()[:60] or "新对话"
+            connection.execute(text("INSERT INTO agent_conversations (id,title,model,created_at,updated_at) VALUES (:id,:title,:model,:now,:now)"), {"id": conversation_id, "title": title, "model": model, "now": now})
+        connection.execute(text("INSERT INTO agent_tasks (id,prompt,status,model,input_files_json,output_files_json,conversation_id,created_at,updated_at) VALUES (:id,:prompt,'queued',:model,:input_files,'[]',:conversation_id,:now,:now)"), {"id": task_id, "prompt": payload.prompt, "model": model, "input_files": json.dumps(payload.file_paths), "conversation_id": conversation_id, "now": now})
+    output_dir = resolve_agent_output_dir(payload.output_dir)
+    running_agent_tasks[task_id] = asyncio.create_task(execute_agent_task(task_id, messages, model, api_key, output_dir))
+    return {"id": task_id, "status": "queued", "output": "", "error": "", "conversation_id": conversation_id}
 
 @app.get("/api/agent/tasks")
 def list_agent_tasks() -> list[dict]:
@@ -521,6 +603,41 @@ def get_agent_task(task_id: str) -> dict:
     if not row: raise HTTPException(404, "Task not found")
     return agent_task_dict(row)
 
+@app.get("/api/agent/tasks/{task_id}/stream")
+async def stream_agent_task(task_id: str):
+    with engine.connect() as connection:
+        exists = connection.execute(text("SELECT id FROM agent_tasks WHERE id=:id"), {"id": task_id}).scalar_one_or_none()
+    if not exists: raise HTTPException(404, "Task not found")
+    queue = subscribe_task_events(task_id)
+    with engine.connect() as connection:
+        row = connection.execute(text(AGENT_TASK_SELECT + " WHERE id=:id"), {"id": task_id}).mappings().first()
+    task = agent_task_dict(row)
+    snapshot = task_output_buffers.get(task_id)
+    if snapshot is None: snapshot = task["output"] or ""
+    skip_until = len(snapshot)
+
+    async def event_stream():
+        try:
+            yield f"event: snapshot\ndata: {json.dumps({'output': snapshot}, ensure_ascii=False)}\n\n"
+            if task["status"] in {"succeeded", "failed", "cancelled"}:
+                yield f"event: done\ndata: {json.dumps({'id': task_id, 'status': task['status'], 'output': snapshot, 'error_message': task['error_message'], 'output_files': task['output_files']}, ensure_ascii=False)}\n\n"
+                return
+            while True:
+                try: event = await asyncio.wait_for(queue.get(), timeout=15)
+                except asyncio.TimeoutError:
+                    yield ": keep-alive\n\n"; continue
+                if event["type"] == "delta":
+                    text = event["text"]; offset = event["offset"]
+                    if offset + len(text) <= skip_until: continue
+                    if offset < skip_until: text = text[skip_until - offset:]
+                    if text: yield f"event: delta\ndata: {json.dumps({'text': text}, ensure_ascii=False)}\n\n"
+                elif event["type"] == "done":
+                    yield f"event: done\ndata: {json.dumps(event['task'], ensure_ascii=False)}\n\n"
+                    return
+        finally:
+            unsubscribe_task_events(task_id, queue)
+    return StreamingResponse(event_stream(), media_type="text/event-stream", headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})
+
 @app.post("/api/agent/tasks/{task_id}/cancel")
 async def cancel_agent_task(task_id: str) -> dict[str, str]:
     with engine.begin() as connection:
@@ -529,6 +646,38 @@ async def cancel_agent_task(task_id: str) -> dict[str, str]:
     runner = running_agent_tasks.pop(task_id, None)
     if runner: runner.cancel()
     return {"id": task_id, "status": "cancelled"}
+
+@app.get("/api/agent/conversations")
+def list_agent_conversations() -> list[dict]:
+    with engine.connect() as connection:
+        rows = connection.execute(text(
+            "SELECT c.id,c.title,c.model,c.created_at,c.updated_at,COUNT(t.id) AS task_count "
+            "FROM agent_conversations c LEFT JOIN agent_tasks t ON t.conversation_id=c.id "
+            "GROUP BY c.id,c.title,c.model,c.created_at,c.updated_at ORDER BY c.updated_at DESC LIMIT 100"
+        )).mappings().all()
+    return [dict(row) for row in rows]
+
+@app.get("/api/agent/conversations/{conversation_id}")
+def get_agent_conversation(conversation_id: str) -> dict:
+    with engine.connect() as connection:
+        conversation = connection.execute(text(AGENT_CONVERSATION_SELECT + " WHERE id=:id"), {"id": conversation_id}).mappings().first()
+        if not conversation: raise HTTPException(404, "Conversation not found")
+        rows = connection.execute(text(AGENT_TASK_SELECT + " WHERE conversation_id=:id ORDER BY created_at"), {"id": conversation_id}).mappings().all()
+    return {"conversation": dict(conversation), "tasks": [agent_task_dict(row) for row in rows]}
+
+@app.get("/api/agent/outputs/content")
+def agent_output_content(path: str) -> dict:
+    target = Path(path).expanduser().resolve()
+    with engine.connect() as connection:
+        allowed = {item for value in connection.execute(text("SELECT output_files_json FROM agent_tasks")).scalars() for item in parse_file_list(value)}
+    if str(target) not in allowed: raise HTTPException(403, "File is not an Agent output")
+    if not target.is_file(): raise HTTPException(404, "File not found")
+    extension = target.suffix.lower()
+    if extension not in PREVIEW_EXTENSIONS: raise HTTPException(415, "Preview is not supported for this file type")
+    if target.stat().st_size > MAX_PREVIEW_BYTES: raise HTTPException(413, "File is too large to preview")
+    try: content = target.read_text(encoding="utf-8", errors="replace")
+    except OSError: raise HTTPException(500, "Failed to read file")
+    return {"name": target.name, "path": str(target), "extension": extension.lstrip("."), "content": content}
 
 @app.post("/api/agent/write-preview")
 def write_preview(payload: AgentWriteInput) -> dict:
