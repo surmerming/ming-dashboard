@@ -23,13 +23,18 @@ export type IconName =
   | 'clip'
   | 'tools'
   | 'shield'
+  | 'audio'
+  | 'sync'
+  | 'skills'
   | 'image'
   | 'upload'
-  | 'square';
+  | 'square'
+  | 'server'
+  | 'external';
 
 export type Priority = '高' | '中' | '低';
 
-export type PageId = 'home' | 'calendar' | 'todo' | 'search' | 'agent' | 'note' | 'focus' | 'image';
+export type PageId = 'home' | 'calendar' | 'todo' | 'search' | 'agent' | 'note' | 'focus' | 'image' | 'audio' | 'skills' | 'wool' | 'services';
 
 export type CalendarCategory = 'work' | 'personal' | 'agent';
 export type ScheduleColor = 'blue' | 'green' | 'yellow' | 'red' | 'purple';

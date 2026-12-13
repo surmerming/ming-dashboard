@@ -1,5 +1,4 @@
-import { useCallback, useRef, useState } from 'react';
-import { Sidebar } from './components/layout/Sidebar';
+import { lazy, Suspense, useCallback, useRef, useState } from 'react';
 import { Topbar } from './components/layout/Topbar';
 import { Toast } from './components/Toast';
 import { HomePage } from './components/home/HomePage';
@@ -8,8 +7,11 @@ import { CalendarPage } from './components/calendar/CalendarPage';
 import { SearchPage } from './components/search/SearchPage';
 import { AgentPage } from './components/agent/AgentPage';
 import { FocusPage } from './components/focus/FocusPage';
+import { SkillsPage } from './components/skills/SkillsPage';
+import { AudioPage } from './components/audio/AudioPage';
 import { ImagePage } from './components/image/ImagePage';
 import { NotePage } from './components/note/NotePage';
+import { ServicesPage } from './components/services/ServicesPage';
 import { SettingsModal } from './components/settings/SettingsModal';
 import { useAgentChat } from './hooks/useAgentChat';
 import { useFocusTimer } from './hooks/useFocusTimer';
@@ -20,21 +22,11 @@ import { useToast } from './hooks/useToast';
 import { pickFiles } from './host';
 import type { FileSearchResult, PageId, TodoActions } from './types';
 
-const pageLabels: Record<PageId, string> = {
-  home: '首页',
-  calendar: '日程',
-  todo: '待办事项',
-  search: '文件搜索',
-  agent: '办公 Agent',
-  note: '随手记',
-  focus: '番茄钟',
-  image: '图片处理',
-};
+const WoolPage = lazy(() => import('./components/wool/WoolPage'));
 
 export default function App() {
   const [activePage, setActivePage] = useState<PageId>('home');
   const [is24Hour, setIs24Hour] = useState(true);
-  const [sidebarOpen, setSidebarOpen] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
   const contentRef = useRef<HTMLElement>(null);
   const todoSectionRef = useRef<HTMLElement>(null);
@@ -57,13 +49,7 @@ export default function App() {
 
   function navigate(page: PageId) {
     setActivePage(page);
-    setSidebarOpen(false);
     contentRef.current?.scrollTo({ top: 0, behavior: 'smooth' });
-  }
-
-  function modulePending(label: string) {
-    setSidebarOpen(false);
-    showToast(`${label}将在后续页面中开放`);
   }
 
   function toggleFocus() {
@@ -109,14 +95,10 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      {sidebarOpen && <button className="sidebar-mask" aria-label="关闭导航" onClick={() => setSidebarOpen(false)} />}
-      <Sidebar open={sidebarOpen} activePage={activePage} onNavigate={navigate} onPending={modulePending} />
-
       <div className="main-shell">
         <Topbar
-          pageLabel={pageLabels[activePage]}
-          section={activePage === 'focus' || activePage === 'image' ? '工具箱' : undefined}
-          onOpenNav={() => setSidebarOpen(true)}
+          activePage={activePage}
+          onNavigate={navigate}
           onOpenSettings={() => setSettingsOpen(true)}
           onNewConversation={startNewAgentConversation}
         />
@@ -175,7 +157,15 @@ export default function App() {
             />
           )}
           {activePage === 'focus' && <FocusPage timer={focus} onToggle={toggleFocus} />}
+          {activePage === 'wool' && (
+            <Suspense fallback={<p role="status">正在加载羊毛情报…</p>}>
+              <WoolPage />
+            </Suspense>
+          )}
+          {activePage === 'audio' && <AudioPage />}
+          {activePage === 'skills' && <SkillsPage showToast={showToast} />}
           {activePage === 'image' && <ImagePage onContinueInChat={continueImageInChat} />}
+          {activePage === 'services' && <ServicesPage showToast={showToast} />}
         </main>
       </div>
 

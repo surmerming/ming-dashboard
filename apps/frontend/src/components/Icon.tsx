@@ -66,6 +66,9 @@ const iconPaths: Record<IconName, ReactNode> = {
       <path d="M12 8v5M12 16h.01" />
     </>
   ),
+  sync: <path d="M20 4v6h-6M4 20v-6h6M20 10a8.3 8.3 0 0 0-15-3M4 14a8.3 8.3 0 0 0 15 3" />,
+  skills: <path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5" />,
+  audio: <path d="M3 10v4m4-8v12m5-16v20m5-15v10m4-7v4" />,
   image: (
     <>
       <rect x="3" y="4" width="18" height="16" rx="2" />
@@ -75,6 +78,20 @@ const iconPaths: Record<IconName, ReactNode> = {
   ),
   upload: <path d="M12 16V4M7 9l5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" />,
   square: <rect x="3.75" y="3.75" width="16.5" height="16.5" rx="3.5" />,
+  server: (
+    <>
+      <rect x="3" y="4" width="18" height="7" rx="2" />
+      <rect x="3" y="13" width="18" height="7" rx="2" />
+      <path d="M7 7.5h.01M7 16.5h.01" />
+    </>
+  ),
+  external: (
+    <>
+      <path d="M14 4h6v6" />
+      <path d="M20 4 11 13" />
+      <path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5" />
+    </>
+  ),
 };
 
 export function Icon({ name, small = false }: { name: IconName; small?: boolean }) {

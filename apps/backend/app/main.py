@@ -19,9 +19,13 @@ from pydantic import BaseModel, AliasChoices, Field
 from sqlalchemy import create_engine, text
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
+from app.skills import router as skills_router
+from app.audio import router as audio_router
 from app.image.router import router as image_router
 from app.image.storage import start_cleanup_loop
 from app.notes.router import router as notes_router
+from app.wool.router import router as wool_router
+from app.services import router as services_router
 
 
 class Settings(BaseSettings):
@@ -54,8 +58,12 @@ app.add_middleware(
     allow_headers=["*"],
     allow_private_network=True,
 )
+app.include_router(audio_router)
+app.include_router(skills_router)
 app.include_router(image_router)
 app.include_router(notes_router)
+app.include_router(wool_router)
+app.include_router(services_router)
 engine = create_engine(settings.database_url, pool_pre_ping=True)
 @app.get("/api/health")
 def health() -> dict[str, str]: return {"status":"ok","service":settings.app_name}

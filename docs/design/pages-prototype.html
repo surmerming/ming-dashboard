@@ -1949,6 +1949,8 @@
         <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
         <path d="M3 3v5h5M12 7v5l3 2" />
       </symbol>
+      <symbol id="i-skills" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5" /></symbol>
+      <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2" /><rect x="3" y="13" width="18" height="7" rx="2" /><path d="M7 7.5h.01M7 16.5h.01" /></symbol>
     </svg>
 
     <div class="app">
@@ -1993,15 +1995,12 @@
           </button>
         </div>
         <div class="nav-group">
-          <div class="nav-label">后续模块</div>
-          <button class="nav-item muted">
-            <svg class="ico"><use href="#i-chart" /></svg><span class="label">自媒体 Dashboard</span>
+          <div class="nav-label">管理</div>
+          <button class="nav-item" data-nav="skills" onclick="go('skills')">
+            <svg class="ico"><use href="#i-skills" /></svg><span class="label">Skill 管理</span>
           </button>
-          <button class="nav-item muted">
-            <svg class="ico"><use href="#i-pen" /></svg><span class="label">创作中心</span>
-          </button>
-          <button class="nav-item muted">
-            <svg class="ico"><use href="#i-rss" /></svg><span class="label">RSS 订阅中心</span>
+          <button class="nav-item" data-nav="services" onclick="go('services')">
+            <svg class="ico"><use href="#i-server" /></svg><span class="label">服务管理</span>
           </button>
         </div>
       </aside>
@@ -2424,6 +2423,24 @@
               </div>
             </div>
           </section>
+          <section class="page" id="page-skills">
+            <div class="page-head">
+              <div>
+                <h1>Skill 管理</h1>
+                <p>管理 · 自定义技能的创建、发布与调用配置（详见应用）。</p>
+              </div>
+            </div>
+            <div class="card" style="padding:32px;text-align:center;color:var(--muted)">该页面已在应用中实现，请在应用中体验完整功能。</div>
+          </section>
+          <section class="page" id="page-services">
+            <div class="page-head">
+              <div>
+                <h1>服务管理</h1>
+                <p>管理 · 本机服务的进程、配置与端口管理（详见应用）。</p>
+              </div>
+            </div>
+            <div class="card" style="padding:32px;text-align:center;color:var(--muted)">该页面已在应用中实现，请在应用中体验完整功能。</div>
+          </section>
         </main>
       </div>
     </div>
@@ -2518,6 +2535,8 @@
         note: { cur: '随手记' },
         focus: { parent: '工具箱', cur: '番茄钟' },
         image: { parent: '工具箱', cur: '图片处理' },
+        skills: { parent: '管理', cur: 'Skill 管理' },
+        services: { parent: '管理', cur: '服务管理' },
       };
       function go(id) {
         document.querySelectorAll('.page').forEach((p) => p.classList.remove('active'));

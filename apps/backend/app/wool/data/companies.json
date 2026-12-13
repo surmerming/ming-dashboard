@@ -1,0 +1,2488 @@
+[
+  {
+    "id": "729c87507a72",
+    "name": "字节跳动",
+    "region": "国内",
+    "site": "https://www.volcengine.com",
+    "aliases": "豆包 / 火山方舟 / 火山引擎 / 即梦 / Dreamina / Seedream / Seedance / TRAE / 扣子 Coze / 海绵音乐",
+    "product_count": 12,
+    "free_count": 12,
+    "paid_count": 12,
+    "permanent_free_count": 9,
+    "limited_count": 1,
+    "five_star_count": 3,
+    "best_score": 5,
+    "avg_score": 4.2,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程",
+      "图像与视觉",
+      "平台与基础设施",
+      "文本与大模型",
+      "音视频与语音"
+    ],
+    "top_free_service": "Doubao-Seed-Evolving / Doubao-Seed-2.1-pro 等语言模型",
+    "top_free_quota": "首次开通语言模型每个模型立享50万免费Tokens；图像生成模型50至200张、语音合成5000字符、流式与录音文件语音识别各20小时、向量模型50万tokens、联网资源2万次/月；可开启安心体验模式，仅消耗免费额度、用尽自动停服不产生费用",
+    "service_ids": [
+      "bcce2ef2c83d",
+      "8252de8110ca",
+      "a6da6299ec77",
+      "6ede3e50b6a6",
+      "da3edd70f2ec",
+      "dbb3035f3990",
+      "ca243234816b",
+      "cb3d440a606a",
+      "7fa7faa79874",
+      "91a9cf486752",
+      "c571391fd2ce",
+      "c6a426f1ab46"
+    ]
+  },
+  {
+    "id": "2b681c0a24ba",
+    "name": "Google",
+    "region": "海外",
+    "site": "https://ai.google.dev",
+    "aliases": "Gemini / AI Studio / Veo / Flow / Imagen / Nano Banana / Vertex AI / Firebase Studio / Code Assist",
+    "product_count": 13,
+    "free_count": 10,
+    "paid_count": 12,
+    "permanent_free_count": 10,
+    "limited_count": 0,
+    "five_star_count": 7,
+    "best_score": 5,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程",
+      "图像与视觉",
+      "平台与基础设施",
+      "文本与大模型",
+      "音视频与语音"
+    ],
+    "top_free_service": "Gemini 2.5 Flash Preview TTS / 3.1 Flash TTS",
+    "top_free_quota": "Google AI Studio 免费层中 Gemini 2.5 Flash Preview TTS 的文本输入与音频输出均标为 Free of charge，可用自然语言指令控制语气、语速与多说话人；Gemini 2.5 Pro TTS 与 3.1 Flash TTS 无免费层",
+    "service_ids": [
+      "3440d80e203f",
+      "51ed61074f87",
+      "baafaa1165f8",
+      "d803ea52bbc2",
+      "772599d5baf6",
+      "c7efc6e490eb",
+      "c57fa5717762",
+      "e6a65156c0bd",
+      "9d99f478f0cd",
+      "2eeb0b42fd9c",
+      "0c12341b84c7",
+      "51c8ebb866e6",
+      "8564acb4b388"
+    ]
+  },
+  {
+    "id": "4f8d0c7375da",
+    "name": "阿里巴巴",
+    "region": "国内",
+    "site": "https://www.aliyun.com",
+    "aliases": "通义千问 / 百炼 / 万相 / 灵码 / Qoder / CosyVoice / Wan",
+    "product_count": 9,
+    "free_count": 9,
+    "paid_count": 9,
+    "permanent_free_count": 6,
+    "limited_count": 3,
+    "five_star_count": 5,
+    "best_score": 5,
+    "avg_score": 4.4,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程",
+      "图像与视觉",
+      "文本与大模型",
+      "音视频与语音"
+    ],
+    "top_free_service": "Fun-CosyVoice3-0.5B / CosyVoice 2",
+    "top_free_quota": "Apache-2.0 开源，权重在 HuggingFace 与 ModelScope，自部署无限量免费且可商用，支持 9 种语言与 18 种以上中文方言、零样本声音克隆、流式首包约 150ms",
+    "service_ids": [
+      "202376813826",
+      "54558c2b2cb9",
+      "bbf2a9954276",
+      "282b3a216bf2",
+      "3327dee1ee41",
+      "f6d39f124868",
+      "1fbceb64c432",
+      "3a1b06415889",
+      "00993f6b2ac9"
+    ]
+  },
+  {
+    "id": "3842b661854a",
+    "name": "腾讯",
+    "region": "国内",
+    "site": "https://cloud.tencent.com",
+    "aliases": "混元 / 腾讯云 / TokenHub / 元宝 / ima / CodeBuddy / WorkBuddy",
+    "product_count": 9,
+    "free_count": 8,
+    "paid_count": 9,
+    "permanent_free_count": 5,
+    "limited_count": 3,
+    "five_star_count": 5,
+    "best_score": 5,
+    "avg_score": 4.1,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程",
+      "图像与视觉",
+      "文本与大模型",
+      "音视频与语音"
+    ],
+    "top_free_service": "Free / Pro / Team",
+    "top_free_quota": "Free $0：100 积分/月加每日活跃奖励 30 积分/天（限时活动），新用户注册登录赠 250 积分（14 天有效）；限免期补全不限次、全模型可选、自动任务 99 个；另有 Pro 7 天试用",
+    "service_ids": [
+      "240fc24f1054",
+      "81211d759259",
+      "2656f13537d3",
+      "261f40fefd95",
+      "4dde2407e0ba",
+      "071b0b8e7355",
+      "6dbdaa33fa7c",
+      "940d7dfcfef8",
+      "d43bd78ba8aa"
+    ]
+  },
+  {
+    "id": "11f3242118ff",
+    "name": "Microsoft",
+    "region": "海外",
+    "site": "https://azure.microsoft.com",
+    "aliases": "Azure / GitHub Copilot / GitHub Models / Bing Image Creator / Designer / Copilot Studio",
+    "product_count": 6,
+    "free_count": 6,
+    "paid_count": 4,
+    "permanent_free_count": 3,
+    "limited_count": 3,
+    "five_star_count": 2,
+    "best_score": 5,
+    "avg_score": 3.8,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程",
+      "图像与视觉",
+      "平台与基础设施",
+      "文本与大模型",
+      "音视频与语音"
+    ],
+    "top_free_service": "Azure AI Speech Free F0 神经语音",
+    "top_free_quota": "Free F0 层每月 50 万个神经语音字符免费，另有语音转文本 5 音频小时/月、自定义实时转写 5 小时/月、语音翻译 5 小时/月、1 个免费托管模型；免费层永久有效不过期",
+    "service_ids": [
+      "beb174ebd850",
+      "8ce8aebbe840",
+      "726b5db72e1f",
+      "ef88d46ef9c0",
+      "1b2ada0368eb",
+      "6123be26bdf0"
+    ]
+  },
+  {
+    "id": "833381db3c11",
+    "name": "MiniMax",
+    "region": "国内",
+    "site": "https://www.minimax.io",
+    "aliases": "海螺 AI / Hailuo / MiniMax Audio / Music",
+    "product_count": 6,
+    "free_count": 5,
+    "paid_count": 6,
+    "permanent_free_count": 2,
+    "limited_count": 1,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 2.5,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉",
+      "文本与大模型",
+      "音视频与语音"
+    ],
+    "top_free_service": "speech-2.8-hd / speech-2.8-turbo / MiniMax Audio",
+    "top_free_quota": "MiniMax Audio 免费层约 10000 积分/月，第三方 2026 年整理约合 12 分钟 HD 语音与 3 个音色位；官方 Speech-02 公告称可免费开始体验",
+    "service_ids": [
+      "77e20d68a2ad",
+      "e1b55099b4c4",
+      "9372d03f9be5",
+      "834e38b5594a",
+      "8e1dfb28a01b",
+      "1d157b4e1988"
+    ]
+  },
+  {
+    "id": "a19ee5a9fdc1",
+    "name": "OpenAI",
+    "region": "海外",
+    "site": "https://openai.com",
+    "aliases": "ChatGPT / GPT / Sora / DALL·E / Codex / Whisper",
+    "product_count": 9,
+    "free_count": 4,
+    "paid_count": 8,
+    "permanent_free_count": 3,
+    "limited_count": 1,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 2.1,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程",
+      "图像与视觉",
+      "文本与大模型",
+      "音视频与语音"
+    ],
+    "top_free_service": "ChatGPT 免费版（GPT-5.6 Luna 无限文本对话）",
+    "top_free_quota": "$0 永久免费；2026-08-10 起纯文本对话不限次数（受滥用防护约束），默认模型 GPT-5.6 Luna，另可用 GPT-5 Thinking Mini；图片生成、文件上传、语音、深度研究、Codex、记忆与上下文仍有独立额度；Instant 总上下文 27K、输入约 12 页文本",
+    "service_ids": [
+      "da1cdda569be",
+      "4aff8f395f11",
+      "525edae44a12",
+      "941ce36b0989",
+      "917d81800aef",
+      "777726255b1d",
+      "95086978c4a9",
+      "926594d9e0c3",
+      "630739597530"
+    ]
+  },
+  {
+    "id": "0cc2662f5eb1",
+    "name": "百度",
+    "region": "国内",
+    "site": "https://cloud.baidu.com",
+    "aliases": "文心 / 千帆 / 文心一格 / Comate",
+    "product_count": 5,
+    "free_count": 4,
+    "paid_count": 4,
+    "permanent_free_count": 2,
+    "limited_count": 1,
+    "five_star_count": 2,
+    "best_score": 5,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程",
+      "图像与视觉",
+      "文本与大模型"
+    ],
+    "top_free_service": "个人标准版 / 专业版 / 旗舰版",
+    "top_free_quota": "个人标准版 ¥0，首次注册赠 5,000 积分，智能补全免费",
+    "service_ids": [
+      "5d6360dc7122",
+      "479e879ee877",
+      "1406143e93ed",
+      "34c237549934",
+      "d3de5f7b0acc"
+    ]
+  },
+  {
+    "id": "6fa7654d1909",
+    "name": "Hugging Face",
+    "region": "海外",
+    "site": "https://huggingface.co",
+    "aliases": "Spaces / Inference Providers / ZeroGPU",
+    "product_count": 4,
+    "free_count": 4,
+    "paid_count": 4,
+    "permanent_free_count": 4,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 3.5,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "平台与基础设施",
+      "文本与大模型"
+    ],
+    "top_free_service": "Spaces CPU Basic / ZeroGPU",
+    "top_free_quota": "免费 CPU Space：2 vCPU、16GB RAM、50GB 非持久盘，48 小时无访问自动休眠；免费账号每日约 5 分钟 ZeroGPU 共享 GPU（中优先级队列），最多 2 个 ZeroGPU Gradio Space",
+    "service_ids": [
+      "c617917bd8ec",
+      "51ce105f3fe3",
+      "981523a4df03",
+      "0def226e286e"
+    ]
+  },
+  {
+    "id": "c879d832124a",
+    "name": "Mistral AI",
+    "region": "海外",
+    "site": "https://mistral.ai",
+    "aliases": "Le Chat / La Plateforme",
+    "product_count": 4,
+    "free_count": 4,
+    "paid_count": 4,
+    "permanent_free_count": 4,
+    "limited_count": 0,
+    "five_star_count": 1,
+    "best_score": 5,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程",
+      "文本与大模型"
+    ],
+    "top_free_service": "La Plateforme / Mistral Studio 免费 Experiment（Free mode）层",
+    "top_free_quota": "不绑信用卡即可创建 API Key 免费调用全模型阵容，仅需邮箱与手机号（SMS）验证；2026-10-07 起定价页撤下每月 $10 API 额度文案，改为后台按模型与负载限频的 Free mode，不再公布具体数字（实测约 1 请求/秒）",
+    "service_ids": [
+      "f60616f49cb7",
+      "d045460e4fff",
+      "aea82b8f3e59",
+      "d481012f9b3d"
+    ]
+  },
+  {
+    "id": "e1c5b1e8e01c",
+    "name": "Stability AI",
+    "region": "海外",
+    "site": "https://stability.ai",
+    "aliases": "Stable Diffusion / Stable Image / Stable Audio",
+    "product_count": 3,
+    "free_count": 3,
+    "paid_count": 3,
+    "permanent_free_count": 2,
+    "limited_count": 1,
+    "five_star_count": 1,
+    "best_score": 5,
+    "avg_score": 3.3,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉",
+      "音视频与语音"
+    ],
+    "top_free_service": "Stable Diffusion 3.5 / SDXL / SDXL Turbo 开放权重自部署",
+    "top_free_quota": "SD 3.5 与 SDXL 等开放权重免费下载自部署，零单张授权费；Community License 下年营收低于100万美元可免费商用",
+    "service_ids": [
+      "b0a441206895",
+      "20f1610a7122",
+      "c2920ea9ad2b"
+    ]
+  },
+  {
+    "id": "48ddc7669116",
+    "name": "智谱 AI",
+    "region": "国内",
+    "site": "https://bigmodel.cn",
+    "aliases": "GLM / BigModel / AutoClaw",
+    "product_count": 3,
+    "free_count": 3,
+    "paid_count": 3,
+    "permanent_free_count": 2,
+    "limited_count": 1,
+    "five_star_count": 2,
+    "best_score": 5,
+    "avg_score": 4.7,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程",
+      "文本与大模型"
+    ],
+    "top_free_service": "GLM-4.7-Flash / GLM-4.6V-Flash 等免费API模型",
+    "top_free_quota": "GLM-4.7-Flash（200K上下文）、GLM-4.6V-Flash、GLM-4.5-Flash、GLM-4-Flash-250414、GLM-Z1-Flash、GLM-4.1V-Thinking-Flash、CogView-3-Flash图像生成、CogVideoX-Flash视频生成等一批模型的输入、输出、缓存全部永久免费；多数付费模型的缓存存储目前限时免费",
+    "service_ids": [
+      "dab2a014ccaa",
+      "a1b84522c427",
+      "88fbf5f57937"
+    ]
+  },
+  {
+    "id": "2cced23e469a",
+    "name": "科大讯飞",
+    "region": "国内",
+    "site": "https://www.xfyun.cn",
+    "aliases": "星火 / 星辰 MaaS / 讯飞开放平台",
+    "product_count": 3,
+    "free_count": 3,
+    "paid_count": 3,
+    "permanent_free_count": 2,
+    "limited_count": 1,
+    "five_star_count": 2,
+    "best_score": 5,
+    "avg_score": 4.3,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "文本与大模型",
+      "音视频与语音"
+    ],
+    "top_free_service": "星火Lite / 星火API免费包",
+    "top_free_quota": "Lite模型0元/百万tokens永久免费（QPS 2）；个人认证免费包20万tokens（20路并发）、企业认证免费包100万tokens（40路并发），均0元领取；新用户每个模型20万tokens免费额度",
+    "service_ids": [
+      "a5bff0bc1926",
+      "dcc3f82013d1",
+      "d500d2fbc36b"
+    ]
+  },
+  {
+    "id": "74c0fda1054b",
+    "name": "Amazon",
+    "region": "海外",
+    "site": "https://aws.amazon.com",
+    "aliases": "AWS / Bedrock / Polly / Amazon Q Developer",
+    "product_count": 3,
+    "free_count": 2,
+    "paid_count": 3,
+    "permanent_free_count": 1,
+    "limited_count": 1,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程",
+      "文本与大模型",
+      "音视频与语音"
+    ],
+    "top_free_service": "Kiro Free / Pro / Pro+ / Pro Max / Power",
+    "top_free_quota": "Kiro Free $0 永久免费：每月 50 credits，可用 Auto、开放权重模型（Qwen3 Coder Next、DeepSeek 3.2、MiniMax、GLM-5 等）与 Claude Sonnet 4.5，含 IDE 与 CLI、受速率限制；首次从 Free 升 Pro 当月剩余时间免费并赠 500 试用 credits（12 个月有效）；符合条件学生可获 1 年每月 1,000 credits",
+    "service_ids": [
+      "59f6acba0e26",
+      "22d143d27e1e",
+      "b116f791f83a"
+    ]
+  },
+  {
+    "id": "b780a23b530e",
+    "name": "Anthropic",
+    "region": "海外",
+    "site": "https://www.anthropic.com",
+    "aliases": "Claude / Claude Code",
+    "product_count": 3,
+    "free_count": 2,
+    "paid_count": 3,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程",
+      "文本与大模型"
+    ],
+    "top_free_service": "Claude API（Fable 5.2 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5）",
+    "top_free_quota": "官方 FAQ 称新用户可获得用于测试 API 的 free credits，金额未公布；无持续免费层",
+    "service_ids": [
+      "55e21dbe77f6",
+      "7a99f5fe2f2b",
+      "f78af4a3d49d"
+    ]
+  },
+  {
+    "id": "585f871356cb",
+    "name": "Perplexity",
+    "region": "海外",
+    "site": "https://www.perplexity.ai",
+    "aliases": "Sonar / Education Pro",
+    "product_count": 3,
+    "free_count": 2,
+    "paid_count": 2,
+    "permanent_free_count": 0,
+    "limited_count": 2,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 2.3,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程",
+      "文本与大模型"
+    ],
+    "top_free_service": "Education Pro / 合作伙伴赠送 / Free",
+    "top_free_quota": "学生或教师经 SheerID 验证可获 1 个月 Perplexity Pro 免费；Free 版每日约 3 次 Pro Search、每月 1 次 Research；Xfinity、Airtel、SoftBank、Samsung、Revolut 等运营商/银行/设备捆绑常送 12 个月 Pro",
+    "service_ids": [
+      "02d5224a2ae2",
+      "ce3344857a2f",
+      "04032867a76e"
+    ]
+  },
+  {
+    "id": "a5b966cdcb60",
+    "name": "Cloudflare",
+    "region": "海外",
+    "site": "https://developers.cloudflare.com/workers-ai/",
+    "aliases": "Workers AI / Neurons",
+    "product_count": 2,
+    "free_count": 2,
+    "paid_count": 2,
+    "permanent_free_count": 2,
+    "limited_count": 0,
+    "five_star_count": 2,
+    "best_score": 5,
+    "avg_score": 5.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "平台与基础设施",
+      "文本与大模型"
+    ],
+    "top_free_service": "Workers AI 推理（Free 与 Paid 均含免费额度）",
+    "top_free_quota": "Workers Free 与 Paid 计划均含每天 10,000 Neurons 免费推理额度，UTC 00:00 重置，无需信用卡即可开始",
+    "service_ids": [
+      "135c54ee7df8",
+      "bc67f0aa610a"
+    ]
+  },
+  {
+    "id": "a5a9ae86f4a7",
+    "name": "Cognition",
+    "region": "海外",
+    "site": "https://devin.ai",
+    "aliases": "Devin / Windsurf / Devin Desktop",
+    "product_count": 2,
+    "free_count": 2,
+    "paid_count": 2,
+    "permanent_free_count": 2,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程"
+    ],
+    "top_free_service": "Free / Pro / Max / Teams",
+    "top_free_quota": "Free $0：轻量 Agent 配额、有限模型、无限 inline edits、无限 Tab 补全",
+    "service_ids": [
+      "d07b4c5cd5fa",
+      "4fc6fbb6cecb"
+    ]
+  },
+  {
+    "id": "bdb257ece191",
+    "name": "Cohere",
+    "region": "海外",
+    "site": "https://docs.cohere.com/docs/rate-limits",
+    "aliases": "",
+    "product_count": 2,
+    "free_count": 2,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 1,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程",
+      "文本与大模型"
+    ],
+    "top_free_service": "North Mini Code 免费代码模型（30B/3B Apache 2.0）",
+    "top_free_quota": "官方定价页将 Command A+（Apache 2.0）标为 $0；north-mini-code 在 Trial 与 Production key 上均免费，至达到速率上限为止",
+    "service_ids": [
+      "99acb0d8b15e",
+      "4cffc0b62c38"
+    ]
+  },
+  {
+    "id": "3c40046f0800",
+    "name": "Dify",
+    "region": "海外",
+    "site": "https://dify.ai",
+    "aliases": "Dify Cloud / Community Edition",
+    "product_count": 2,
+    "free_count": 2,
+    "paid_count": 2,
+    "permanent_free_count": 2,
+    "limited_count": 0,
+    "five_star_count": 2,
+    "best_score": 5,
+    "avg_score": 5.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "平台与基础设施"
+    ],
+    "top_free_service": "Community Edition 自托管",
+    "top_free_quota": "Community 版免费自部署：公开仓库全部核心功能、单一工作空间，无应用数与消息数限制（遵守 Dify 开源许可），官方要求最低 2 核 CPU 加 4GiB 内存",
+    "service_ids": [
+      "5754a5329970",
+      "ee49a0c59d70"
+    ]
+  },
+  {
+    "id": "088472395b26",
+    "name": "NVIDIA",
+    "region": "海外",
+    "site": "https://build.nvidia.com",
+    "aliases": "NIM / NIM API",
+    "product_count": 2,
+    "free_count": 2,
+    "paid_count": 2,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 3.5,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉",
+      "文本与大模型"
+    ],
+    "top_free_service": "NVIDIA Build（原 NIM）build.nvidia.com 托管 API",
+    "top_free_quota": "注册免费 NVIDIA Developer 账号并完成邮箱与手机验证即得 1,000 推理积分，可在 API Keys 页 Request More 再申请 4,000（合计上限 5,000）；约 40 RPM（账号下所有 NIM 模型合计）；无需信用卡",
+    "service_ids": [
+      "ccf7dc689669",
+      "8d9cd139a904"
+    ]
+  },
+  {
+    "id": "16462c5c970a",
+    "name": "Replicate",
+    "region": "海外",
+    "site": "https://replicate.com/pricing",
+    "aliases": "",
+    "product_count": 2,
+    "free_count": 2,
+    "paid_count": 2,
+    "permanent_free_count": 0,
+    "limited_count": 2,
+    "five_star_count": 0,
+    "best_score": 2,
+    "avg_score": 2.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "平台与基础设施",
+      "文本与大模型"
+    ],
+    "top_free_service": "Replicate 公开模型 / Try for Free",
+    "top_free_quota": "官方账单文档：可在精选模型上免费试跑，跑一阵后会被要求设置账单；免费运行次数未公开、无每月重置、无永久免费层，未绑卡限 1 请求/秒（6 RPM）",
+    "service_ids": [
+      "2a480d463f2c",
+      "b63dfc8e0718"
+    ]
+  },
+  {
+    "id": "92ebe3bb320a",
+    "name": "商汤科技",
+    "region": "国内",
+    "site": "https://www.sensenova.cn",
+    "aliases": "SenseNova / 日日新",
+    "product_count": 2,
+    "free_count": 2,
+    "paid_count": 2,
+    "permanent_free_count": 0,
+    "limited_count": 2,
+    "five_star_count": 2,
+    "best_score": 5,
+    "avg_score": 5.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程",
+      "文本与大模型"
+    ],
+    "top_free_service": "SenseNova Token Plan（Free公测档，6.8 Flash / U1.6 Lite）",
+    "top_free_quota": "公测期完全免费开放，0元/月，限时放量，覆盖SenseNova 6.8 Flash与SenseNova U1.6 Lite，提供SenseNova Skills体系，最多创建20个API Key",
+    "service_ids": [
+      "cea8ae15feaf",
+      "c95a19e329a8"
+    ]
+  },
+  {
+    "id": "0c317d65ad30",
+    "name": "快手",
+    "region": "国内",
+    "site": "https://klingai.com",
+    "aliases": "可灵 Kling",
+    "product_count": 2,
+    "free_count": 2,
+    "paid_count": 2,
+    "permanent_free_count": 1,
+    "limited_count": 1,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉",
+      "音视频与语音"
+    ],
+    "top_free_service": "Kling 3.0 / 2.6 视频生成",
+    "top_free_quota": "非会员每日登录领取免费灵感值，第三方 2026 年整理约 66 点/日，约够 1 条 5 至 8 秒视频；免费生成带品牌水印且不可商用；主体智能补全每天 3 次免费",
+    "service_ids": [
+      "dfee666882ba",
+      "e71684bb298c"
+    ]
+  },
+  {
+    "id": "819fc1982697",
+    "name": "月之暗面",
+    "region": "国内",
+    "site": "https://www.moonshot.cn",
+    "aliases": "Kimi / Moonshot AI",
+    "product_count": 2,
+    "free_count": 2,
+    "paid_count": 2,
+    "permanent_free_count": 2,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "文本与大模型"
+    ],
+    "top_free_service": "Kimi智能助手 / K3.1",
+    "top_free_quota": "Free档0元/月（年付折算月价0元），含基础Agent额度、1个Agent并发任务、2个定时任务、2个小组件任务、2个项目、500MB项目存储",
+    "service_ids": [
+      "bea1dcadac1a",
+      "870508212cf0"
+    ]
+  },
+  {
+    "id": "e56bb5e37587",
+    "name": "硅基流动",
+    "region": "国内",
+    "site": "https://siliconflow.cn",
+    "aliases": "SiliconFlow",
+    "product_count": 2,
+    "free_count": 2,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 1,
+    "best_score": 5,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "文本与大模型"
+    ],
+    "top_free_service": "Hunyuan-MT-7B / Xing4.0-29B / PaddleOCR-VL-1.5 / bge-m3 / Kolors 等免费模型",
+    "top_free_quota": "官方定价页标为免费的模型包括tencent/Hunyuan-MT-7B、XingChenAGI/Xing4.1-Preview、Xing4.0-29B、THUDM/GLM-Z1-9B-0414、PaddleOCR-VL-1.5、BAAI/bge-m3、bge-reranker-v2-m3、bge-large-zh-v1.5、bge-large-en-v1.5、Kwai-Kolors/Kolors生图、FunAudioLLM/SenseVoiceSmall及XingChenASR与XingChenGSR系列，输入输出均0元",
+    "service_ids": [
+      "95623cba31ff",
+      "a52b2c9479f9"
+    ]
+  },
+  {
+    "id": "b464c14018d4",
+    "name": "Black Forest Labs",
+    "region": "海外",
+    "site": "https://bfl.ai",
+    "aliases": "FLUX",
+    "product_count": 2,
+    "free_count": 1,
+    "paid_count": 2,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 1,
+    "best_score": 5,
+    "avg_score": 3.5,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉"
+    ],
+    "top_free_service": "FLUX.2 [klein] 4B / 9B、FLUX.2 [dev] 32B、FLUX.1 [schnell] 开放权重自部署",
+    "top_free_quota": "[schnell] 与 [klein] 4B 为 Apache 2.0 许可，权重免费下载、可商用、可无限自部署；[klein] 9B 与 [dev] 32B 权重免费但限非商用",
+    "service_ids": [
+      "187b1f60c0c8",
+      "d52327aa2575"
+    ]
+  },
+  {
+    "id": "2b8939917b6a",
+    "name": "DeepSeek",
+    "region": "国内",
+    "site": "https://www.deepseek.com",
+    "aliases": "深度求索",
+    "product_count": 2,
+    "free_count": 1,
+    "paid_count": 2,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "文本与大模型"
+    ],
+    "top_free_service": "DeepSeek 网页版 / App",
+    "top_free_quota": "官方网页与App仍免费开放，含深度思考、联网搜索、文件阅读、超长上下文，但2026-11中旬起已首次对免费用户设限：单次输入上限压缩至约4万字、超过7天无活跃交互的长对话不可接续、每日对话次数设上限并提示额度已达上限",
+    "service_ids": [
+      "0f99c74d8c2a",
+      "52ba7b858d23"
+    ]
+  },
+  {
+    "id": "d034eb8e0b8f",
+    "name": "Groq",
+    "region": "海外",
+    "site": "https://console.groq.com/docs/rate-limits",
+    "aliases": "",
+    "product_count": 2,
+    "free_count": 1,
+    "paid_count": 2,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 1,
+    "best_score": 5,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "文本与大模型"
+    ],
+    "top_free_service": "Groq API 免费层（GPT-OSS / Qwen / Whisper / Orpheus）",
+    "top_free_quota": "免费开源模型 1,000 请求/天、30 RPM、8,000 TPM、200,000 tokens/天（按组织而非 API key）；无需信用卡，缓存 token 不计入额度",
+    "service_ids": [
+      "864ba4b0d0d7",
+      "c17791e646de"
+    ]
+  },
+  {
+    "id": "8d546a6dea9f",
+    "name": "Meta",
+    "region": "海外",
+    "site": "https://www.llama.com",
+    "aliases": "Llama / Muse / AudioCraft",
+    "product_count": 2,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 1,
+    "best_score": 5,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "文本与大模型"
+    ],
+    "top_free_service": "Llama 4 Scout / Maverick 开放权重自托管",
+    "top_free_quota": "权重免费下载、自托管零 per-token 费用；Llama 4 Community License 允许商用，但月活超 7 亿需单独授权且须标注 Built with Llama",
+    "service_ids": [
+      "4f80fa2df475",
+      "0ea6913ead67"
+    ]
+  },
+  {
+    "id": "12ecf701d30c",
+    "name": "OpenRouter",
+    "region": "海外",
+    "site": "https://openrouter.ai",
+    "aliases": ":free 模型目录",
+    "product_count": 2,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 1,
+    "best_score": 5,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "文本与大模型"
+    ],
+    "top_free_service": "OpenRouter :free 免费模型目录",
+    "top_free_quota": "约 14 个 :free 模型 $0/token；20 请求/分钟、50 请求/天；账户累计购买满 $10 积分后升到 1,000 请求/天（20 RPM 不变）",
+    "service_ids": [
+      "2312c04cd57f",
+      "b31775346231"
+    ]
+  },
+  {
+    "id": "992978aca1ec",
+    "name": "xAI",
+    "region": "海外",
+    "site": "https://x.ai",
+    "aliases": "Grok",
+    "product_count": 2,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 0,
+    "limited_count": 1,
+    "five_star_count": 0,
+    "best_score": 2,
+    "avg_score": 1.5,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "文本与大模型"
+    ],
+    "top_free_service": "xAI Console Playground / Grok for Startups",
+    "top_free_quota": "每个 Console 账号可在 Playground 免费试用 Grok 模型（官方 x.ai/api FAQ 确认）；Grok for Startups 为申请制积分（批准后 20% 发放、运行后 80%，6–12 个月真实用量），未公布金额",
+    "service_ids": [
+      "8be807d4ac09",
+      "c0e2b1c4be3e"
+    ]
+  },
+  {
+    "id": "a1773d62a609",
+    "name": "360",
+    "region": "国内",
+    "site": "https://n.cn",
+    "aliases": "纳米 AI",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "文本与大模型"
+    ],
+    "top_free_service": "纳米AI搜索 / 智能体平台（360）",
+    "top_free_quota": "免费版0元，基础AI搜索、多模型切换、部分智能体与写作功能可免费使用，日常搜索不限量；注册赠30纳米币，超能模式任务型Agent免费，知识库免费限50页内且不支持图表解析",
+    "service_ids": [
+      "78f9c53ba1a2"
+    ]
+  },
+  {
+    "id": "7bc25d25f16d",
+    "name": "Adobe",
+    "region": "海外",
+    "site": "https://www.adobe.com/products/firefly.html",
+    "aliases": "Firefly",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉"
+    ],
+    "top_free_service": "Firefly 网页/移动/桌面 标准图像生成、生成式填充与第三方模型",
+    "top_free_quota": "Firefly Free $0/月，提供每日有限免费生成次数（标准图像、视频、音频，官方未公布具体数字），每日额度自动重置",
+    "service_ids": [
+      "bdfc7f1f8d32"
+    ]
+  },
+  {
+    "id": "ad571ab20520",
+    "name": "Aider",
+    "region": "开源",
+    "site": "https://aider.chat",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 1,
+    "best_score": 5,
+    "avg_score": 5.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程"
+    ],
+    "top_free_service": "终端开源 AI 结对编程（BYOK）",
+    "top_free_quota": "完全免费开源（Apache-2.0），无订阅、无账号、无用量上限、无速率限制，BYOK，可接本地模型",
+    "service_ids": [
+      "297a406fe4a2"
+    ]
+  },
+  {
+    "id": "d9791a673d9e",
+    "name": "Anysphere",
+    "region": "海外",
+    "site": "https://cursor.com/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程"
+    ],
+    "top_free_service": "Hobby 免费版 / 个人版",
+    "top_free_quota": "Hobby $0：有限 Agent 请求、有限 Tab 补全、可用 Composer，无需信用卡；官方定价页恢复展示 Pro 试用入口",
+    "service_ids": [
+      "4505b8279747"
+    ]
+  },
+  {
+    "id": "061d50454221",
+    "name": "Canva",
+    "region": "海外",
+    "site": "https://www.canva.com",
+    "aliases": "Magic Studio / Dream Lab",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉"
+    ],
+    "top_free_service": "Canva Dream Lab / Magic Media / Canva AI 文生图",
+    "top_free_quota": "Canva Free $0：Dream Lab 每月20 credits、Canva AI 累计50 credits、Veo 3 视频每月5次、Canva AI 每月有限消息数；为永久免费层而非试用",
+    "service_ids": [
+      "ebfbd9199ab9"
+    ]
+  },
+  {
+    "id": "59b6b72134c1",
+    "name": "Cartesia",
+    "region": "海外",
+    "site": "https://cartesia.ai/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "Sonic 3.5 / Ink 实时语音",
+    "top_free_quota": "免费层 $0/月 20000 积分/月，约 1 积分/字符，另含约 $1 预付 Voice Agent 额度，无需信用卡，含 TTS 与 STT，仅限个人非商用",
+    "service_ids": [
+      "00d060afd5d1"
+    ]
+  },
+  {
+    "id": "f23d8171a89d",
+    "name": "Cerebras",
+    "region": "海外",
+    "site": "https://cerebras.ai/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 0,
+    "limited_count": 1,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "文本与大模型"
+    ],
+    "top_free_service": "Cerebras Inference API Free Trial",
+    "top_free_quota": "新账号添加已验证支付方式后获一次性 $5 促销积分，激活后 30 天过期；gpt-oss-120b / Qwen 3.8 27B 免费试用层 5 RPM、30K 未缓存 TPM、90K 总 TPM、100 万 tokens/小时与 100 万 tokens/天",
+    "service_ids": [
+      "7592b55862b4"
+    ]
+  },
+  {
+    "id": "f406a965fa3b",
+    "name": "Cline",
+    "region": "开源",
+    "site": "https://cline.bot/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 1,
+    "best_score": 5,
+    "avg_score": 5.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程"
+    ],
+    "top_free_service": "开源 VS Code 扩展 / BYOK",
+    "top_free_quota": "VS Code 扩展 Apache-2.0 开源永久免费，无限本地使用、自带模型密钥 BYOK，只需支付模型推理成本；接 Ollama 或 LM Studio 本地模型可为 $0",
+    "service_ids": [
+      "4196abf0aeb8"
+    ]
+  },
+  {
+    "id": "cff5e1b7b2e6",
+    "name": "Continue.dev",
+    "region": "开源",
+    "site": "https://continue.dev",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 1,
+    "best_score": 5,
+    "avg_score": 5.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程"
+    ],
+    "top_free_service": "开源 IDE 扩展与 CLI",
+    "top_free_quota": "核心 VS Code 与 JetBrains 扩展 Apache-2.0 开源免费，任意模型 BYOK、可接本地 Ollama，无软件用量限制与订阅",
+    "service_ids": [
+      "e5ec4a68c42e"
+    ]
+  },
+  {
+    "id": "e4966a52ec15",
+    "name": "Craiyon",
+    "region": "海外",
+    "site": "https://www.craiyon.com/en/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉"
+    ],
+    "top_free_service": "Craiyon（原 DALL·E Mini）文生图与 Lite/Pro 模型",
+    "top_free_quota": "无需注册即可文生图，纯文字提示生成不消耗edit credits、可无限出图（带水印、公开、基础画质、忙时排队）；免费账号另有每日免费edit credits用于修图/放大/图生图/SVG/视频",
+    "service_ids": [
+      "a1c84beb94fa"
+    ]
+  },
+  {
+    "id": "d7ab4f1e7ff2",
+    "name": "DeepInfra",
+    "region": "海外",
+    "site": "https://deepinfra.com/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 0,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "文本与大模型"
+    ],
+    "top_free_service": "DeepInfra Serverless 开源模型",
+    "top_free_quota": "$5 注册试用金，无需信用卡，用完即止、不按月重置；覆盖 185+ 模型，另有 4 个免费模型（DeepSeek-V3.1、Qwen3-32B、Qwen2.5-72B-Instruct、GLM-4.7）",
+    "service_ids": [
+      "4a7f36cd51c2"
+    ]
+  },
+  {
+    "id": "fc64b48ce78e",
+    "name": "ElevenLabs",
+    "region": "海外",
+    "site": "https://elevenlabs.io",
+    "aliases": "Eleven v4 / Scribe",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "Eleven v4 / Multilingual v2 TTS 与 STT",
+    "top_free_quota": "免费层 $0/月 10000 积分/月，约 10 分钟 Multilingual v2 语音或 Flash/Turbo 约 20 分钟，含 TTS、语音转文本、音效、音乐、3 个 Studio 项目，无需信用卡，仅限非商用",
+    "service_ids": [
+      "b7fbb5ae6d44"
+    ]
+  },
+  {
+    "id": "c75765c2928e",
+    "name": "Fireworks AI",
+    "region": "海外",
+    "site": "https://fireworks.ai/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 0,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "文本与大模型"
+    ],
+    "top_free_service": "Fireworks AI Serverless 推理",
+    "top_free_quota": "新账号 $1 免费积分，一次性、无需信用卡；无每月续期的免费额度",
+    "service_ids": [
+      "db6d3292cbc1"
+    ]
+  },
+  {
+    "id": "d3c00ff41f43",
+    "name": "Fish Audio",
+    "region": "海外",
+    "site": "https://fish.audio/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "S2.1 Pro / s2.1-pro-free API",
+    "top_free_quota": "免费计划 $0/月 8000 积分约 7 分钟 TTS，单次最多 500 字符，无需绑卡，含语音克隆与 Discovery 音色库，月度额度不结转，商用需付费套餐与已验证音色；控制台自带的 TTS 测试合成、音色试听与预览另有限时免费",
+    "service_ids": [
+      "96860aa6b76d"
+    ]
+  },
+  {
+    "id": "21829224f9f8",
+    "name": "Flowith",
+    "region": "海外",
+    "site": "https://flowith.io/pricing/",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 0,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程"
+    ],
+    "top_free_service": "Starter / Pro / Ultimate / Infinite",
+    "top_free_quota": "Starter $0：一次性 300 Credits（非每月补发）、5 个并发任务、仅标准模型、Agent Neo 每月 1 次、5 次/天 Nano Banana 免费生成、无商用授权",
+    "service_ids": [
+      "baa62ee0add8"
+    ]
+  },
+  {
+    "id": "7dbe2e633cab",
+    "name": "FramePack",
+    "region": "开源",
+    "site": "https://github.com/lllyasviel/FramePack",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "FramePack 13B 图生视频",
+    "top_free_quota": "Apache-2.0 开源，本地 Gradio 桌面应用免费无限生成，13B 模型仅需 6GB 显存即可生成 60 秒 30fps 共 1800 帧视频，无云端按次计费",
+    "service_ids": [
+      "686d4c3a948c"
+    ]
+  },
+  {
+    "id": "92a0e38854fb",
+    "name": "Genspark",
+    "region": "海外",
+    "site": "https://www.genspark.ai",
+    "aliases": "AI Drive / Speakly",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程"
+    ],
+    "top_free_service": "Free / Plus / Pro / Team",
+    "top_free_quota": "Free 永久免费、无需信用卡：每天 100 积分（累计有终身上限）、1GB AI Drive、Speakly 语音每周 4,000 字、有限模型与 Agent",
+    "service_ids": [
+      "10fea8bd71fa"
+    ]
+  },
+  {
+    "id": "f50de89c704f",
+    "name": "HeyGen",
+    "region": "海外",
+    "site": "https://www.heygen.com/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "Avatar IV / Video Agent 数字人",
+    "top_free_quota": "免费层每月 3 条视频，部分地区按帮助中心为 1 至 3 条，每条最长 1 分钟，带水印，720p 分享链接，1 个自定义视频头像加 500 个预设形象，30 多种语言，无需信用卡；另有工具页每日 2 段 5 秒 480p 或 768p 免费预览",
+    "service_ids": [
+      "73cb74347055"
+    ]
+  },
+  {
+    "id": "72fd2c05de73",
+    "name": "Hume AI",
+    "region": "海外",
+    "site": "https://www.hume.ai/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "Octave 1 / Octave 2 TTS 与 EVI",
+    "top_free_quota": "免费层 $0/月 10000 TTS 字符/月约 10 分钟，另含 5 分钟 EVI 语音对话额度、无限声音克隆的创建与使用、15 RPM、1 并发连接",
+    "service_ids": [
+      "9d92b1b37e0e"
+    ]
+  },
+  {
+    "id": "9d7bf32b3c3a",
+    "name": "Ideogram",
+    "region": "海外",
+    "site": "https://ideogram.ai/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉"
+    ],
+    "top_free_service": "Ideogram 4.6 / 4.5 / 4.0 文字渲染图像生成（App 与 MCP）",
+    "top_free_quota": "免费层面向符合条件的Google/Apple/Microsoft登录账号按周发放慢速积分，官方不公布数量（第三方口径约10-30个/周）；免费图公开、仅慢速队列、无私密生成，官方不提供订阅免费试用",
+    "service_ids": [
+      "de58808b4ae3"
+    ]
+  },
+  {
+    "id": "b4301e4bc1ae",
+    "name": "LG",
+    "region": "海外",
+    "site": "https://docs.exaone.ai",
+    "aliases": "EXAONE / K-EXAONE",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 0,
+    "permanent_free_count": 0,
+    "limited_count": 1,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": false,
+    "groups": [
+      "文本与大模型"
+    ],
+    "top_free_service": "EXAONE API Platform / K-EXAONE 2.5 免费 API",
+    "top_free_quota": "2026-11-09 起面向所有开发者、初创、企业与研究机构免费开放，注册后在 docs.exaone.ai 领取 API Key 即可零成本调用；K-EXAONE 2.5 为 7500 亿总参数 / 约 310 亿激活的 MoE、512K 上下文，走 OpenAI 兼容协议（模型 ID k-exaone_v2.5），支持对话、工具调用、结构化输出与流式",
+    "service_ids": [
+      "db5ac547b7e3"
+    ]
+  },
+  {
+    "id": "850637b76ae4",
+    "name": "LangChain",
+    "region": "海外",
+    "site": "https://www.langchain.com",
+    "aliases": "LangSmith / LangGraph",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "平台与基础设施"
+    ],
+    "top_free_service": "LangSmith Developer / Plus；LangChain 开源框架",
+    "top_free_quota": "Developer $0/席位/月：每月 5,000 条 base traces、1 席位，之后按量；另含 7 LSU Fleet 与 8 LSU Sandboxes 免费额度；LangChain、LangGraph、Deep Agents 框架 MIT 开源免费",
+    "service_ids": [
+      "b051065d0d7f"
+    ]
+  },
+  {
+    "id": "be1b6f1b8366",
+    "name": "Leonardo.ai",
+    "region": "海外",
+    "site": "https://leonardo.ai/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉"
+    ],
+    "top_free_service": "Leonardo.Ai 网页创作套件与 Production API",
+    "top_free_quota": "Free 层每日150 Fast Tokens（每24小时重置、不滚存），可用大部分模型与标准速度，生成公开",
+    "service_ids": [
+      "d58697b02949"
+    ]
+  },
+  {
+    "id": "4ee2910ec543",
+    "name": "Lightricks",
+    "region": "海外",
+    "site": "https://ltx.io",
+    "aliases": "LTX Video / LTX Studio",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "LTX-2.5 / LTX-Video 0.9.5",
+    "top_free_quota": "权重、代码与 LTX Desktop 本地应用免费开源，自部署无按次费用、无用量限制；许可为 LTX Model License，年营收低于 1000 万美元的组织免费商用",
+    "service_ids": [
+      "797326766798"
+    ]
+  },
+  {
+    "id": "8e519ea9f358",
+    "name": "Lovable",
+    "region": "海外",
+    "site": "https://lovable.dev/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程"
+    ],
+    "top_free_service": "Free / Pro / Business / Enterprise",
+    "top_free_quota": "Free 永久免费、无需信用卡：每天 5 credits（每月上限 30）加每月 20 Cloud credits、公开项目、无限协作者、全档双向 GitHub 同步",
+    "service_ids": [
+      "cd0ef84c3236"
+    ]
+  },
+  {
+    "id": "062789fc86d7",
+    "name": "Luma Labs",
+    "region": "海外",
+    "site": "https://lumalabs.ai/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 0,
+    "limited_count": 1,
+    "five_star_count": 0,
+    "best_score": 2,
+    "avg_score": 2.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "Ray3.2 / Ray3.14 / Luma Agents",
+    "top_free_quota": "官方定价页当前仅列 Plus/Pro/Ultra 三档付费方案，无永久免费层；新账号仅有限量试用积分，第三方称约每月 8 个草稿视频或每日约 250 积分，均未在官方页确认",
+    "service_ids": [
+      "cbd1fed592a2"
+    ]
+  },
+  {
+    "id": "27d95f3aed64",
+    "name": "Manus",
+    "region": "海外",
+    "site": "https://manus.im",
+    "aliases": "Manus / Wide Research",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程"
+    ],
+    "top_free_service": "Free / Pro / Max / Team",
+    "top_free_quota": "Free $0：每日刷新 300 积分（但每月从该池最多只能消耗 1,500 积分）、1 个并发任务、2 个定时自动化、Chat Mode 不耗积分、Agent Mode 仅 Manus 2.0 Lite；新注册另赠 1,000 Free Credits；免费方案含发布功能",
+    "service_ids": [
+      "3756b7ade73a"
+    ]
+  },
+  {
+    "id": "d44c2c5216ec",
+    "name": "Modal",
+    "region": "海外",
+    "site": "https://modal.com/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 1,
+    "best_score": 5,
+    "avg_score": 5.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "平台与基础设施"
+    ],
+    "top_free_service": "Starter / Team / Enterprise（Serverless GPU）",
+    "top_free_quota": "Starter $0 月费，每月 $30 免费计算额度（GPU/CPU/内存按秒计），含 3 席位、100 容器 / 10 GPU 并发、1 TiB/月免费 Volumes、5 个定时 cron、200 个已部署应用",
+    "service_ids": [
+      "1b782d0ab5d3"
+    ]
+  },
+  {
+    "id": "486af5da11b1",
+    "name": "Notion",
+    "region": "海外",
+    "site": "https://www.notion.com",
+    "aliases": "Notion AI / Custom Agents",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 0,
+    "limited_count": 1,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程"
+    ],
+    "top_free_service": "Free/Plus 试用 AI 与 Business 完整 AI",
+    "top_free_quota": "Free $0 与 Plus $10/月仅含限量试用版 Notion AI（Notion Agent、会议纪要、企业搜索、Research Mode 均为 Limited Trial），官方不公布具体次数",
+    "service_ids": [
+      "c25349d6d8d3"
+    ]
+  },
+  {
+    "id": "4d75d43c4b54",
+    "name": "Ollama",
+    "region": "开源",
+    "site": "https://ollama.com/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 1,
+    "best_score": 5,
+    "avg_score": 5.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "平台与基础设施"
+    ],
+    "top_free_service": "本地推理（含各自云端付费档）",
+    "top_free_quota": "本地运行开源模型永久免费、无 token 费用：Ollama 本地模型明确 $0（MIT 开源，官方称本地模型永远免费，Free 云档另含 starter 用量额度与 1 并发）；LM Studio 桌面版家庭与工作使用均免费（llama.cpp / Apple MLX、离线语音转写、LM Link 最多 5 台设备、有限网页搜索）",
+    "service_ids": [
+      "2717651ae08f"
+    ]
+  },
+  {
+    "id": "e4ce1e81b2e4",
+    "name": "PicLumen",
+    "region": "海外",
+    "site": "https://www.piclumen.com/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉"
+    ],
+    "top_free_service": "PicLumen AI 图像与视频生成（多模型聚合）",
+    "top_free_quota": "免费层每日10 free Lumens（约10张图或1条视频），另有 Relax 模式可用 PicLumen 自家模型无限排队生成；免费下载带水印；官方定价页另挂「新创作者20 Lumens/天起步加速」的促销文案",
+    "service_ids": [
+      "09a56b3dea00"
+    ]
+  },
+  {
+    "id": "59a3960b409b",
+    "name": "Pika",
+    "region": "海外",
+    "site": "https://pika.art/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "Pika 2.5 / H3 Flex 视频生成",
+    "top_free_quota": "免费层 $0，可用全部模型、无水印，但不含商用许可、不含优先队列与新模型抢先体验；官方定价页未列明免费层每日积分数字，第三方 2026 年整理称约 30 至 80 积分/日",
+    "service_ids": [
+      "b2e753c910de"
+    ]
+  },
+  {
+    "id": "44b27f181843",
+    "name": "PixVerse",
+    "region": "海外",
+    "site": "https://app.pixverse.ai/subscribe",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 1,
+    "best_score": 5,
+    "avg_score": 5.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "PixVerse V6 / C1 视频生成",
+    "top_free_quota": "Basic 免费层初始 60 积分加每日 30 积分，每日重置且 UTC 日终过期，输出最高 540P 并带水印；付费档每日 60 积分",
+    "service_ids": [
+      "4831294491de"
+    ]
+  },
+  {
+    "id": "0f7b18da6760",
+    "name": "PlayHT",
+    "region": "海外",
+    "site": "https://playht.co/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "PlayHT 3.0 / 多语言语音克隆",
+    "top_free_quota": "Starter 免费层 $0 永久、10000 积分/月，官网首页另写 10000 字符/月与 5 个标准音色，含 1 个声音克隆位、1 个团队席位、MP3 输出、30 字符/秒实时合成，无需信用卡",
+    "service_ids": [
+      "1e5dda27c210"
+    ]
+  },
+  {
+    "id": "b9a9483170c0",
+    "name": "Playground AI",
+    "region": "海外",
+    "site": "https://playground.com/design/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉"
+    ],
+    "top_free_service": "Playground 设计画布（PGv3 / GPT Image 2 / Nano Banana / Seedream）",
+    "top_free_quota": "Free 层每3小时滚动窗口最多5张 PGv3 图、每月6个共享高级模型积分、每天限2次下载，含全球免版税商用许可，无需信用卡",
+    "service_ids": [
+      "ca2ef209dc62"
+    ]
+  },
+  {
+    "id": "d017b23bbc03",
+    "name": "Pollinations.ai",
+    "region": "海外",
+    "site": "https://pollinations.ai/",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 0,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "平台与基础设施"
+    ],
+    "top_free_service": "Pollinations 图像/多模态开放 API 与免费 Pollen 积分",
+    "top_free_quota": "官网首页2026-12-01已转为「One API」密钥 + Pollen 按量计费体系，免费部分为注册送每周约1.5 Pollen、完成 GitHub/Discord/发布应用等 Quests 赚免费积分、部分0 Pollen 模型；旧版 image.pollinations.ai/prompt/ 匿名免key GET 是否仍无条件可用存在冲突（有2026-09实测第二次即返回402并要求按张付$0.01 USDC）",
+    "service_ids": [
+      "7f03b4a499be"
+    ]
+  },
+  {
+    "id": "2bfde77cf6e9",
+    "name": "Quora",
+    "region": "海外",
+    "site": "https://poe.com",
+    "aliases": "Poe",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程"
+    ],
+    "top_free_service": "Free / Starter / Premium / Pro",
+    "top_free_quota": "Free $0：账户最多保留 300 compute points（不累积、不滚存），可用免费 bot、创建自定义 bot、访问社区 bot",
+    "service_ids": [
+      "a32ac576ebea"
+    ]
+  },
+  {
+    "id": "d640922c0a9d",
+    "name": "Recraft",
+    "region": "海外",
+    "site": "https://www.recraft.ai/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉"
+    ],
+    "top_free_service": "Recraft V4 / V4.1 光栅图与原生 SVG 矢量生成",
+    "top_free_quota": "官方定价页 Free 层为「Limited free credits」，具体为每风格每天3次生成、每天3次图片上传、每次最多2张图；全部图片公开、无商用权、无并发生成、仅可用Recraft自家模型",
+    "service_ids": [
+      "086c2f8650ab"
+    ]
+  },
+  {
+    "id": "8f5d7a29fbfe",
+    "name": "Replit",
+    "region": "海外",
+    "site": "https://replit.com/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程"
+    ],
+    "top_free_service": "Starter / Core / Pro / Enterprise",
+    "top_free_quota": "Starter $0：免费每日 Agent credits（有月度上限、官方不公布金额）、AI 集成免费额度、内置数据库、可发布 1 个应用（30 天后链接下线）、1 次 1 个后台任务、Lite build、带 Made with Replit 标识",
+    "service_ids": [
+      "d46259a2ce69"
+    ]
+  },
+  {
+    "id": "01c7aa225b18",
+    "name": "Resemble AI",
+    "region": "开源",
+    "site": "https://www.resemble.ai/start/start-here",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "Chatterbox MIT 开源 TTS 与 Flex 云 API",
+    "top_free_quota": "Chatterbox 与 Chatterbox Multilingual 以 MIT 许可开源，自部署免费无限、无用量上限、无限流、可本地或内网私有化；官方 Playground 可免注册试用；无永久免费云订阅层",
+    "service_ids": [
+      "51b286dc4a35"
+    ]
+  },
+  {
+    "id": "2d57c224dbe3",
+    "name": "Roo Code",
+    "region": "开源",
+    "site": "https://github.com/RooCodeInc/Roo-Code",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程"
+    ],
+    "top_free_service": "开源 VS Code 扩展 / Roo Code Cloud",
+    "top_free_quota": "VS Code 扩展开源永久免费（Apache-2.0）、无限本地使用、BYOK；Roo Code Cloud 另有免费版与付费套餐 14 天免费试用",
+    "service_ids": [
+      "f823b082b94a"
+    ]
+  },
+  {
+    "id": "80a63a7686f1",
+    "name": "Runway",
+    "region": "海外",
+    "site": "https://runwayml.com/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 0,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "Gen-4.5 / Gen-4 Turbo / Aleph",
+    "top_free_quota": "免费层一次性 125 积分，不按月刷新，约可生成 5 条 Gen-4 Turbo 短片；3 个编辑器项目、5GB 存储、720p 导出带水印，且不开放 Gen-4 视频模型",
+    "service_ids": [
+      "881c0cc87ad6"
+    ]
+  },
+  {
+    "id": "a7986449da99",
+    "name": "SambaNova",
+    "region": "海外",
+    "site": "https://docs.sambanova.ai/docs/en/models/rate-limits",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "文本与大模型"
+    ],
+    "top_free_service": "SambaNova Cloud Free Tier",
+    "top_free_quota": "永久免费层，无需信用卡：每个模型 20 请求/分钟、20 请求/天、200,000 tokens/天，覆盖全部生产与预览模型",
+    "service_ids": [
+      "6d15088f0acf"
+    ]
+  },
+  {
+    "id": "c0b6fe76ba65",
+    "name": "Sand.ai",
+    "region": "国内",
+    "site": "https://sand.ai",
+    "aliases": "MAGI / MAGI-2",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "MAGI-2 Preview 开源视频模型 / 480B 旗舰托管",
+    "top_free_quota": "MAGI-2 Preview 以 Apache-2.0 开源，权重在 Hugging Face 的 sand-ai/MAGI-2-preview、代码在 GitHub，可自部署免费无限生成，约 114B 参数激活 6B，支持文生视频与图生视频生成约 10 秒片段；需 8 张 NVIDIA Hopper GPU",
+    "service_ids": [
+      "111e327bef39"
+    ]
+  },
+  {
+    "id": "6f069ca4eefb",
+    "name": "SeaArt",
+    "region": "国内",
+    "site": "https://www.seaart.ai/",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉"
+    ],
+    "top_free_service": "SeaArt AI 动漫与社区模型生图",
+    "top_free_quota": "免费层每日约130-150 Stamina 算力（24小时重置、不滚存），主流标准模型约6点/图、约合21张/天；另有每日签到、首次创作奖励与部分模型的 Limited-Time Free 慢速队列模式；免费层不能私密生成、视频下载带水印",
+    "service_ids": [
+      "8b80565df445"
+    ]
+  },
+  {
+    "id": "477a45c1215e",
+    "name": "StackBlitz",
+    "region": "海外",
+    "site": "https://bolt.new/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程"
+    ],
+    "top_free_service": "Free / Pro / Teams / Enterprise",
+    "top_free_quota": "Free $0：1M tokens/月、每日 300K tokens 上限、10MB 文件上传、333K web 请求/月、公开与私有项目、站点带 Bolt 品牌、无自定义域名",
+    "service_ids": [
+      "62195aded1a0"
+    ]
+  },
+  {
+    "id": "7b41c451c7f9",
+    "name": "Suno",
+    "region": "海外",
+    "site": "https://suno.com/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 1,
+    "best_score": 5,
+    "avg_score": 5.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "Suno v5.5 / v6-mini 音乐生成",
+    "top_free_quota": "免费层 $0，每日 50 积分约 10 首歌或 5 次生成，每次生成约 10 积分并出 2 个版本，每日重置不累积；仅开放 v4.5-all 或 v6-mini 模型，无商用权、无分轨、无月度下载额度",
+    "service_ids": [
+      "7212db209cd5"
+    ]
+  },
+  {
+    "id": "cad4fa508566",
+    "name": "Synthesia",
+    "region": "海外",
+    "site": "https://www.synthesia.io/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "Express-2 数字人 / Syren 视频智能体",
+    "top_free_quota": "免费 Basic 层 $0/月，每月 10 分钟视频创作或配音约 500 积分、3 个问卷回复，140 多种语言，带 Synthesia 水印且未升级前不能下载 MP4，无需信用卡；官网另有页面写每月 3 分钟约 360 积分，属旧口径",
+    "service_ids": [
+      "87f675989c36"
+    ]
+  },
+  {
+    "id": "4379ebb132ad",
+    "name": "Tensor.Art",
+    "region": "海外",
+    "site": "https://tensor.art/",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉"
+    ],
+    "top_free_service": "Tensor.Art 工作流生图与在线 LoRA 训练",
+    "top_free_quota": "免费 Starter 层每日50 credits（每24小时重置、不滚存），2026-10实测 Z-Image-Turbo 1152x768 单图仅0.36 credits、约合138张/天；最多1536x1024、1-2个常规任务、7天图片存储，无需信用卡",
+    "service_ids": [
+      "6082ad957982"
+    ]
+  },
+  {
+    "id": "6cef7c1380cb",
+    "name": "Udio",
+    "region": "海外",
+    "site": "https://www.udio.com/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 2,
+    "avg_score": 2.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "Udio 音乐生成与编辑器",
+    "top_free_quota": "免费层 10 积分/日加 100 积分/月，均不结转，每天最多 3 首完整 2 分 10 秒长曲，最多 4 首并行生成，无需信用卡",
+    "service_ids": [
+      "b8db64d52921"
+    ]
+  },
+  {
+    "id": "4a7b27e96ba9",
+    "name": "Vercel",
+    "region": "海外",
+    "site": "https://v0.app",
+    "aliases": "v0 / AI SDK",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程"
+    ],
+    "top_free_service": "v0 Free / Plus / Business；Vercel Hobby",
+    "top_free_quota": "v0 Free $0：新用户一次性 $5 credits、7 条消息/天上限、Design Mode 可视化编辑、GitHub 同步、可部署到 Vercel（存量 Free 用户保留每月 $5）；Vercel AI SDK 开源免费；Vercel Hobby 永久免费（100GB 带宽）",
+    "service_ids": [
+      "435263236189"
+    ]
+  },
+  {
+    "id": "5699645ea8c9",
+    "name": "Zapier",
+    "region": "海外",
+    "site": "https://zapier.com",
+    "aliases": "Zapier Agents",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "Agent 与编程"
+    ],
+    "top_free_service": "Agents Free / Pro / Enterprise",
+    "top_free_quota": "Agents Free 永久免费：每月 400 次 activities（单次运行最多 10 次），含实时数据源、网页浏览、Chrome 扩展交互；Zapier 主平台 Free 另有 100 tasks/月",
+    "service_ids": [
+      "5463f172a2bc"
+    ]
+  },
+  {
+    "id": "b69a8d8e93fa",
+    "name": "n8n",
+    "region": "开源",
+    "site": "https://n8n.io/pricing/",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 1,
+    "best_score": 5,
+    "avg_score": 5.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "平台与基础设施"
+    ],
+    "top_free_service": "Community Edition 自托管 / n8n Cloud",
+    "top_free_quota": "Community Edition 自托管免费：无执行次数上限、无活跃工作流数上限、无限用户、全部 350+ 集成与 AI/MCP 节点（Sustainable Use License）；云版仅有 14 天免费试用、无永久免费版",
+    "service_ids": [
+      "3c18e1a162cd"
+    ]
+  },
+  {
+    "id": "a091df84d8e1",
+    "name": "哩布哩布",
+    "region": "国内",
+    "site": "https://www.liblib.art",
+    "aliases": "LiblibAI",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉"
+    ],
+    "top_free_service": "哩布哩布 AI 生图、LoRA 训练与模型社区",
+    "top_free_quota": "会员2.0 体系下免费用户每日登录送20积分（原「算力」已改称「积分」，20算力=1积分），仅当日有效、次日清零；按2张图消耗1积分的轻量模型算约40张/天，基础算法v1.5约80张、Seedream 4.0约20张",
+    "service_ids": [
+      "5f73b04a6956"
+    ]
+  },
+  {
+    "id": "5049f2f145fe",
+    "name": "昆仑万维",
+    "region": "国内",
+    "site": "https://www.mureka.cn",
+    "aliases": "Mureka",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 3.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "Mureka V9.5 / v7.5-all 音乐生成",
+    "top_free_quota": "免费层每天 4 首歌，仅开放免费模型 v7.5-all，注册赠 50 Gold，V9 与 V9 Pro 各 1 次免费试用，约 12 Gold/首；免费层所有导出格式 MP3、WAV、分轨均锁定，作品版权归 Mureka，仅非商用且需署名",
+    "service_ids": [
+      "438174db88bc"
+    ]
+  },
+  {
+    "id": "dc21f90e519f",
+    "name": "生数科技",
+    "region": "国内",
+    "site": "https://www.vidu.com",
+    "aliases": "Vidu",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "音视频与语音"
+    ],
+    "top_free_service": "Vidu Q4 / Q3 视频生成",
+    "top_free_quota": "免费版 ¥0/月，注册赠送体验积分并每日登录赠送积分，免费创建 10 个主体/月；Q4 模型 540P 按 4 积分/秒计费，是付费档单价 2 倍；免费层无商用权",
+    "service_ids": [
+      "a90cb78d46d3"
+    ]
+  },
+  {
+    "id": "4935b5c9c15a",
+    "name": "秘塔科技",
+    "region": "国内",
+    "site": "https://metaso.cn",
+    "aliases": "秘塔 AI 搜索",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "文本与大模型"
+    ],
+    "top_free_service": "秘塔AI搜索（全网 / 文库 / 学术）",
+    "top_free_quota": "免费版0元，无广告，基础全网搜索、带引用来源的结构化答案、自动大纲与脑图、导出Word/PDF可免费使用，研究级搜索每日约4至5次免费额度",
+    "service_ids": [
+      "c1573909dbc7"
+    ]
+  },
+  {
+    "id": "95610c0e9dab",
+    "name": "美团",
+    "region": "国内",
+    "site": "https://longcat.ai",
+    "aliases": "LongCat / LongCat-Flash",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 0,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 1,
+    "best_score": 5,
+    "avg_score": 5.0,
+    "has_free": true,
+    "has_paid": false,
+    "groups": [
+      "文本与大模型"
+    ],
+    "top_free_service": "LongCat API 开放平台（LongCat-Flash 系列）",
+    "top_free_quota": "每日免费额度：LongCat-Flash-Lite 每日独享5000万Token，LongCat-Flash-Chat、Flash-Thinking、Flash-Thinking-2601 三款共享每日500万Token，合计每日约5500万Token按自然日刷新；官方changelog提交反馈可刷新额度，日报称最高可至每日1.2亿Token",
+    "service_ids": [
+      "08638f85898f"
+    ]
+  },
+  {
+    "id": "9b608c5b92d4",
+    "name": "蚂蚁集团",
+    "region": "国内",
+    "site": "https://huggingface.co/inclusionAI",
+    "aliases": "inclusionAI / Ming-Image",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 1,
+    "limited_count": 0,
+    "five_star_count": 1,
+    "best_score": 5,
+    "avg_score": 5.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉"
+    ],
+    "top_free_service": "蚂蚁 inclusionAI Ming-Image-0.2-Design 开源文生图权重自部署",
+    "top_free_quota": "2026-11-25 发布，6B DiT 权重在 Hugging Face 以 MIT 许可免费开放，可免费下载、商用、微调与无限自部署，无营收门槛、无需单独签授权",
+    "service_ids": [
+      "bf370c4e0864"
+    ]
+  },
+  {
+    "id": "8db085b6de4b",
+    "name": "阶跃星辰",
+    "region": "国内",
+    "site": "https://platform.stepfun.com",
+    "aliases": "StepFun / StepAudio",
+    "product_count": 1,
+    "free_count": 1,
+    "paid_count": 1,
+    "permanent_free_count": 0,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 4,
+    "avg_score": 4.0,
+    "has_free": true,
+    "has_paid": true,
+    "groups": [
+      "文本与大模型"
+    ],
+    "top_free_service": "Step 5 Preview / Step Plan 新用户福利",
+    "top_free_quota": "新用户注册即送99元套餐，登录得15天、完成首次调用再得15天、每邀请1位好友注册再获15天（累计最高45天），总福利最长可达75天免费；Step Plan 限时免费覆盖旗舰模型",
+    "service_ids": [
+      "5e953843a4fd"
+    ]
+  },
+  {
+    "id": "1623de677ded",
+    "name": "Together AI",
+    "region": "海外",
+    "site": "https://www.together.ai/pricing",
+    "aliases": "",
+    "product_count": 2,
+    "free_count": 0,
+    "paid_count": 1,
+    "permanent_free_count": 0,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 3,
+    "avg_score": 2.0,
+    "has_free": false,
+    "has_paid": true,
+    "groups": [
+      "文本与大模型"
+    ],
+    "top_free_service": null,
+    "top_free_quota": null,
+    "service_ids": [
+      "d188a2504652",
+      "a8f66d5781ba"
+    ]
+  },
+  {
+    "id": "4506f248e86d",
+    "name": "Midjourney",
+    "region": "海外",
+    "site": "https://www.midjourney.com/pricing",
+    "aliases": "",
+    "product_count": 1,
+    "free_count": 0,
+    "paid_count": 1,
+    "permanent_free_count": 0,
+    "limited_count": 0,
+    "five_star_count": 0,
+    "best_score": 1,
+    "avg_score": 1.0,
+    "has_free": false,
+    "has_paid": true,
+    "groups": [
+      "图像与视觉"
+    ],
+    "top_free_service": null,
+    "top_free_quota": null,
+    "service_ids": [
+      "ca26be856765"
+    ]
+  }
+]
